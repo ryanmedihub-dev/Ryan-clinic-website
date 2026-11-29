@@ -20,6 +20,14 @@ const ContactForm = dynamic(() => import("../pages/contactForm"), {
 });
 import useTrackCTA from "@/lib/useTrackCTA";
 import { groupHeaderNavigation } from "@/lib/serviceNavigation.mjs";
+import { BRANCHES } from "@/lib/branchLocationData";
+
+// Static fallback branch list built from BRANCHES — shown instantly, replaced by API data
+const STATIC_BRANCH_PAGES = Object.values(BRANCHES).map((b) => ({
+  name: `Hair Transplant in ${b.name}`,
+  href: `/hair-transplant-in-${b.name.toLowerCase()}`,
+  description: b.address,
+}));
 
 const Logo = "/uploads/logo-2.png";
 
@@ -31,7 +39,7 @@ const Header = () => {
   const formRef = useRef(null);
   const [transplantPages, setTransplantPages] = useState([]);
   const [treatmentPages, setTreatmentPages] = useState([]);
-  const [branchPages, setBranchPages] = useState([]);
+  const [branchPages, setBranchPages] = useState(STATIC_BRANCH_PAGES);
   const trackCTA = useTrackCTA();
 
   useEffect(() => {

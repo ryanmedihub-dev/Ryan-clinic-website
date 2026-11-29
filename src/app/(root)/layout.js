@@ -92,8 +92,9 @@ export default function PublicLayout({ children }) {
       {/* Structured data — in body for performance (keeps <head> small so LCP preload is discovered faster) */}
       <SchemaMarkup />
       {/* Deferred Google Analytics (GA4) & Meta Pixel */}
-      <script
+      <Script
         id="deferred-analytics-scheduler"
+        strategy="afterInteractive"
         dangerouslySetInnerHTML={{
           __html: `
             (function() {
