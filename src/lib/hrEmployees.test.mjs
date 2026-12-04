@@ -49,6 +49,11 @@ test("HR Reference: Exclusion logic correctly identifies excluded HRs by name an
   assert.equal(isExcludedHr({ name: "Shubham Chitransh" }), true);
   assert.equal(isExcludedHr({ name: "HR Shubham Chitransh" }), true);
   assert.equal(isExcludedHr({ name: "shubham chitransh hr" }), true);
+
+  assert.equal(isExcludedHr({ _id: "6a8842144f9e384454479954", name: "Any Name" }), true, "Excludes Farhin Gul by ObjectId");
+  assert.equal(isExcludedHr({ name: "Farhin Gul" }), true);
+  assert.equal(isExcludedHr({ name: "HR Farhin" }), true);
+  assert.equal(isExcludedHr({ name: "farhin gul hr" }), true);
 });
 
 test("HR Reference: Exclusion logic does NOT exclude any of the 6 active HR employees", () => {
@@ -58,7 +63,8 @@ test("HR Reference: Exclusion logic does NOT exclude any of the 6 active HR empl
 });
 
 test("HR Reference: Display name formatting normalizes to 'HR <Name>' without duplicates", () => {
-  assert.equal(formatHrDisplayName("Farhin Gul"), "HR Farhin Gul");
+  assert.equal(formatHrDisplayName("Palak"), "HR Palak");
+  assert.equal(formatHrDisplayName("HR Palak"), "HR Palak");
   assert.equal(formatHrDisplayName("Hr Aisha"), "HR Aisha");
   assert.equal(formatHrDisplayName("HR Kanishka"), "HR Kanishka");
   assert.equal(formatHrDisplayName("hr Naziya"), "HR Naziya");
@@ -76,9 +82,9 @@ test("HR Reference: buildDisplayHrList generates the complete eligible reference
 
   const expectedNames = [
     "HR Aisha",
-    "HR Farhin Gul",
     "HR Kanishka",
     "HR Naziya",
+    "HR Palak",
     "HR Priya",
     "HR Simran Kaur",
   ];

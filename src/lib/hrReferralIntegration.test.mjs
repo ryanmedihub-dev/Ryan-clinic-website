@@ -64,14 +64,16 @@ function isEligibleHrReference(employee) {
   return true;
 }
 
-// Mock Employee DB
+// Mock Employee DB (aligned with RyanCRM employees collection)
 const mockEmployeeDb = new Map([
   ["6a27ff34d3eb9b2325233664", { _id: "6a27ff34d3eb9b2325233664", name: "Hr Aisha", role: "Hr", isactive: true }],
-  ["6a8842144f9e384454479954", { _id: "6a8842144f9e384454479954", name: "Farhin Gul", role: "Hr", isactive: true }],
+  ["6a8842144f9e384454479954", { _id: "6a8842144f9e384454479954", name: "Farhin Gul", role: "Hr", isactive: false }],
   ["6aad1450930151f9f3c42637", { _id: "6aad1450930151f9f3c42637", name: "HR Kanishka", role: "Hr", isactive: true }],
   ["6a8842144f9e384454479955", { _id: "6a8842144f9e384454479955", name: "Hr Naziya", role: "Hr", isactive: true }],
+  ["6b0a7a080c62e0150d93adc2", { _id: "6b0a7a080c62e0150d93adc2", name: "HR Palak", role: "Hr", isactive: true }],
   ["6aad1249d052e47e774fe842", { _id: "6aad1249d052e47e774fe842", name: "HR Priya", role: "Hr", isactive: true }],
   ["69bd25df9777c5b4424121c1", { _id: "69bd25df9777c5b4424121c1", name: "Hr Simran Kaur", role: "Hr", isactive: true }],
+  ["6a8973abb669227e5fa56766", { _id: "6a8973abb669227e5fa56766", name: "Palak Singh", role: "RECEPTIONIST", isactive: true }],
   [HR_REFERENCE_OTHER_ID, { _id: HR_REFERENCE_OTHER_ID, name: "other", role: "Hr", isactive: false }],
   ["60c72b2f9b1d8b2bad000001", { _id: "60c72b2f9b1d8b2bad000001", name: "Dr. Sharma", role: "Doctor", isactive: true }],
   ["60c72b2f9b1d8b2bad000002", { _id: "60c72b2f9b1d8b2bad000002", name: "Rahul Sales", role: "sales", isactive: true }],
@@ -217,6 +219,24 @@ test("Security: inactive or excluded HR employees are stripped", async () => {
   };
   const savedShubham = await simulateHardenedCandidatesPost(payloadShubham, false);
   assert.equal("assignedHr" in savedShubham, false, "Excluded Shubham must be stripped");
+
+  // Farhin Gul (inactive / excluded)
+  const payloadFarhin = {
+    name: "Candidate",
+    position: "Telecaller",
+    assignedHr: "6a8842144f9e384454479954",
+  };
+  const savedFarhin = await simulateHardenedCandidatesPost(payloadFarhin, false);
+  assert.equal("assignedHr" in savedFarhin, false, "Excluded Farhin Gul must be stripped");
+
+  // Palak Singh (RECEPTIONIST — must not be accepted as HR Palak)
+  const payloadWrongPalak = {
+    name: "Candidate",
+    position: "Telecaller",
+    assignedHr: "6a8973abb669227e5fa56766",
+  };
+  const savedWrongPalak = await simulateHardenedCandidatesPost(payloadWrongPalak, false);
+  assert.equal("assignedHr" in savedWrongPalak, false, "Non-Hr Palak Singh must be stripped");
 });
 
 // ── 6. Malformed ObjectId inputs are stripped ────────────────────────────────

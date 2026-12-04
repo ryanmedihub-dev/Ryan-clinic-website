@@ -2,6 +2,7 @@ import "../../styles/globals.css";
 import Header from "@/components/layouts/Header";
 import Footer from "@/components/layouts/Footer";
 import SchemaMarkup from "@/components/SchemaMarkup";
+import MetaPixelPageView from "@/components/MetaPixelPageView";
 import FloatingCTA from "@/components/layouts/FloatingCTA";
 import dynamic from "next/dynamic";
 const PopupForm = dynamic(() => import("@/components/common/PopupForm"), {
@@ -137,6 +138,7 @@ export default function PublicLayout({ children }) {
                 s.parentNode.insertBefore(t,s)}(window, document,'script',
                 'https://connect.facebook.net/en_US/fbevents.js');
                 fbq('init', '1781962566312448');
+                fbq('init', '1514384740785899');
                 fbq('track', 'PageView');
               }
 
@@ -173,7 +175,15 @@ export default function PublicLayout({ children }) {
           src="https://www.facebook.com/tr?id=1781962566312448&ev=PageView&noscript=1"
           alt=""
         />
+        <img
+          height="1"
+          width="1"
+          style={{ display: "none" }}
+          src="https://www.facebook.com/tr?id=1514384740785899&ev=PageView&noscript=1"
+          alt=""
+        />
       </noscript>
+      <MetaPixelPageView />
 
       <Header />
       {children}

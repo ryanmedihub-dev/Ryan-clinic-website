@@ -15,6 +15,7 @@ export const EXCLUDED_HR_IDS = Object.freeze([
   "6a8c1c9f4b81eed5d782715a", // Anamta
   "69bd264a9777c5b4424121d9", // Muskan
   "6a8842144f9e384454479956", // Shubham Chitransh
+  "6a8842144f9e384454479954", // Farhin Gul
 ]);
 
 // Excluded HR names (case-insensitive, trimmed)
@@ -22,6 +23,8 @@ export const EXCLUDED_HR_NAMES = Object.freeze([
   "shubham chitransh",
   "anamta",
   "muskan",
+  "farhin gul",
+  "farhin",
 ]);
 
 /**
@@ -30,9 +33,9 @@ export const EXCLUDED_HR_NAMES = Object.freeze([
  */
 export const AUTHORITATIVE_ACTIVE_HR_LIST = Object.freeze([
   { _id: "6a27ff34d3eb9b2325233664", name: "Hr Aisha" },
-  { _id: "6a8842144f9e384454479954", name: "Farhin Gul" },
   { _id: "6aad1450930151f9f3c42637", name: "HR Kanishka" },
   { _id: "6a8842144f9e384454479955", name: "Hr Naziya" },
+  { _id: "6b0a7a080c62e0150d93adc2", name: "HR Palak" },
   { _id: "6aad1249d052e47e774fe842", name: "HR Priya" },
   { _id: "69bd25df9777c5b4424121c1", name: "Hr Simran Kaur" },
 ]);

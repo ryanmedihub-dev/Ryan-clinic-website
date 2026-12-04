@@ -1,11 +1,15 @@
 "use client";
 import { useState, useEffect, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
-import { AUTHORITATIVE_ACTIVE_HR_LIST } from "@/lib/hrEmployees";
+import {
+  AUTHORITATIVE_ACTIVE_HR_LIST,
+  HR_REFERENCE_OTHER_ID,
+  buildDisplayHrList,
+} from "@/lib/hrEmployees";
 
 function InterviewFormContent() {
   const searchParams = useSearchParams();
-  const rawSource = (searchParams.get("source") || "direct").trim();
+  const rawSource = (searchParams.get("source") || "qr").trim();
   const isQr = rawSource.toLowerCase() === "qr";
 
   const [hrList, setHrList] = useState(AUTHORITATIVE_ACTIVE_HR_LIST);
@@ -59,57 +63,11 @@ function InterviewFormContent() {
     "Other",
   ];
 
-  // ── HR Reference dropdown: filter + display-name formatting ───────────────
-  // Names to hide from the public reference list (case-insensitive, trimmed).
-  function isExcludedHr(hr) {
-    if (!hr) return false;
-    const name = hr.name || "";
-    const lower = name.trim().toLowerCase();
-    const stripped = lower
-      .replace(/^hr[\s._-]+/i, "")
-      .replace(/[\s._-]+hr$/i, "")
-      .trim();
-
-    const excludedNames = ["shubham chitransh", "anamta", "muskan"];
-    if (excludedNames.includes(stripped) || excludedNames.includes(lower)) {
-      return true;
-    }
-
-    // Safety fallback: exact CRM ObjectIds for the three excluded records
-    const excludedIds = [
-      "6a8c1c9f4b81eed5d782715a", // Anamta
-      "69bd264a9777c5b4424121d9", // Muskan
-      "6a8842144f9e384454479956", // Shubham Chitransh
-    ];
-    if (hr._id && excludedIds.includes(String(hr._id))) {
-      return true;
-    }
-
-    return false;
-  }
-
-  /**
-   * Returns the display label for an HR entry.
-   * - Trims surrounding whitespace.
-   * - If the name already starts with "HR ", "Hr ", "hr " (case-insensitive),
-   *   normalizes the prefix to uppercase "HR " to avoid duplicates like "HR HR Tulsi".
-   * - Otherwise, prepends "HR ".
-   */
-  function formatHrDisplayName(rawName) {
-    const trimmed = (rawName || "").trim();
-    if (/^hr\s+/i.test(trimmed)) {
-      return trimmed.replace(/^hr\s+/i, "HR ");
-    }
-    return `HR ${trimmed}`;
-  }
-
-  // Filtered + formatted list — value (_id) is never modified.
-  const displayHrList = hrList
-    .filter((hr) => !isExcludedHr(hr))
-    .map((hr) => ({ _id: hr._id, displayName: formatHrDisplayName(hr.name) }));
+  // Filtered + formatted list from shared HR config — value (_id) is never modified.
+  const displayHrList = buildDisplayHrList(hrList);
 
   useEffect(() => {
-    const rawSrc = (searchParams.get("source") || "direct").trim();
+    const rawSrc = (searchParams.get("source") || "qr").trim();
     const normalized = rawSrc.toLowerCase() === "qr" ? "qr" : rawSrc;
     setFormData((prev) => ({ ...prev, source: normalized }));
   }, [searchParams]);
@@ -709,8 +667,8 @@ function InterviewFormContent() {
                         {hr.displayName}
                       </option>
                     ))}
-                    {!displayHrList.some((hr) => hr._id === "69bd3e186706eb9cf318ffc9") && (
-                      <option value="69bd3e186706eb9cf318ffc9">Other</option>
+                    {!displayHrList.some((hr) => hr._id === HR_REFERENCE_OTHER_ID) && (
+                      <option value={HR_REFERENCE_OTHER_ID}>Other</option>
                     )}
                   </select>
                   <div className="absolute inset-y-0 right-0 flex items-center px-2 pointer-events-none">

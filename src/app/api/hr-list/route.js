@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { AUTHORITATIVE_ACTIVE_HR_LIST } from "@/lib/hrEmployees";
+import { AUTHORITATIVE_ACTIVE_HR_LIST, isExcludedHr } from "@/lib/hrEmployees";
 
 export async function GET() {
   try {
@@ -20,10 +20,12 @@ export async function GET() {
     if (res.ok) {
       const data = await res.json();
       if (data.success && Array.isArray(data.employees) && data.employees.length > 0) {
-        const employees = data.employees.map((emp) => ({
-          _id: String(emp._id),
-          name: String(emp.name || ""),
-        }));
+        const employees = data.employees
+          .map((emp) => ({
+            _id: String(emp._id),
+            name: String(emp.name || ""),
+          }))
+          .filter((emp) => !isExcludedHr(emp));
 
         return NextResponse.json({
           success: true,
