@@ -78,14 +78,14 @@ export default function AreasWeServe({ city = "Delhi", branch = "Delhi", branchD
                         >
                           {b}
                         </a>
-                        {i < otherBranches.length - 1 ? " & " : ""}
+                        {i < otherBranches.length - 1 ? ", " : ""}
                       </span>
                     );
                   })}
                 </p>
               </div>
               <a
-                href="/"
+                href="/cost"
                 className="inline-flex items-center gap-2 text-[12px] font-semibold py-2 px-4 rounded-xl shrink-0 transition-opacity hover:opacity-90 bg-white/10 text-white border border-white/20"
               >
                 All Locations →

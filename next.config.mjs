@@ -661,16 +661,6 @@ const nextConfig = {
         permanent: true,
       },
       {
-        source: "/treatments/hair-fall-loss-treatment-in-gurgaon",
-        destination: "/alopecia-treatments",
-        permanent: true,
-      },
-      {
-        source: "/treatments/hair-fall-loss-treatment-in-hyderabad",
-        destination: "/alopecia-treatments",
-        permanent: true,
-      },
-      {
         source: "/treatments/hair-fall-loss-treatment-in-jammu",
         destination: "/alopecia-treatments",
         permanent: true,

@@ -61,6 +61,17 @@ const branches = [
       "2nd Floor, 8-2, 316/A/6/A, Road No. 14, Above SBI Bank, Banjara Hills, Hyderabad – 500034",
     phone: "+91-9911111247",
   },
+  {
+    city: "Gurgaon",
+    address:
+      "HOUSE NO- 53, MAIN, Market Rd, Residency Green, Jal Vihar Colony, Sector 46, Gurugram, Haryana 122001",
+    phone: "+91-9911111247",
+  },
+  {
+    city: "Noida",
+    address: "Sector 18, Noida, Uttar Pradesh – 201301",
+    phone: "+91-9911111247",
+  },
 ];
 
 export default function Footer() {

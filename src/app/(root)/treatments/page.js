@@ -121,6 +121,45 @@ const TREATMENT_CARDS = [
     ],
     ctaLabel: "View Delhi Hair Fall Care",
   },
+  {
+    title: "Hair Fall & Loss Treatment in Hyderabad",
+    slug: "/treatments/hair-fall-loss-treatment-in-hyderabad",
+    category: "Hyderabad Clinical Consultation",
+    description:
+      "Doctor-led scalp diagnosis, PRP therapy, and personalised hair loss management at our Banjara Hills, Hyderabad clinic.",
+    highlights: [
+      "Scalp & follicle evaluation in Banjara Hills",
+      "PRP, alopecia, and medical hair loss care",
+      "Convenient access from Jubilee Hills & Gachibowli",
+    ],
+    ctaLabel: "View Hyderabad Hair Fall Care",
+  },
+  {
+    title: "Hair Fall & Loss Treatment in Gurgaon",
+    slug: "/treatments/hair-fall-loss-treatment-in-gurgaon",
+    category: "Gurgaon Clinical Consultation",
+    description:
+      "Clinical hair fall evaluation, PRP therapy, and targeted thinning treatment plans at our Sector 46, Gurugram branch.",
+    highlights: [
+      "Doctor-led scalp assessment in Sector 46",
+      "Minimally invasive options for busy schedules",
+      "Near Millennium City Centre Metro",
+    ],
+    ctaLabel: "View Gurgaon Hair Fall Care",
+  },
+  {
+    title: "Hair Fall & Loss Treatment in Noida",
+    slug: "/treatments/hair-fall-loss-treatment-in-noida",
+    category: "Noida Clinical Consultation",
+    description:
+      "Personalised hair fall diagnosis, PRP sessions, and medical alopecia management in Sector 18, Noida.",
+    highlights: [
+      "In-person scalp check in Sector 18, Noida",
+      "Tailored non-surgical & surgical pathways",
+      "Near Sector 18 & Botanical Garden Metro",
+    ],
+    ctaLabel: "View Noida Hair Fall Care",
+  },
 ];
 
 /* ─── Helper Component ────────────────────────────────────────────────────── */
