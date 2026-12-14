@@ -3,6 +3,7 @@ import { DBConnection } from "@/lib/db";
 import CostPage from "@/models/CostPage";
 import PageBanner from "@/components/layouts/pageBanner";
 import ContactForm from "@/components/pages/contactForm";
+import ClinicHighlightsCard from "@/components/common/ClinicHighlightsCard";
 import { AlertTriangle, ArrowRight, ShieldCheck, MapPin, Phone, CheckCircle2, Sparkles, Calculator } from "lucide-react";
 
 /* ─── Metadata ───────────────────────────────────────────────────────────── */
@@ -10,7 +11,7 @@ import { AlertTriangle, ArrowRight, ShieldCheck, MapPin, Phone, CheckCircle2, Sp
 export const metadata = {
   title: "Hair Transplant Cost – City-Wise Pricing Guide | Ryan Clinic",
   description:
-    "Compare hair transplant cost across Delhi, Mumbai & other cities. Per-graft pricing from ₹40, flexible payment options, doctor-led Sapphire FUE & Turkish Technique. Get your free scalp analysis today.",
+    "Compare hair transplant cost across Delhi, Mumbai & other Ryan Clinic cities. Per-graft pricing from ₹40, doctor-led Sapphire FUE & free scalp analysis.",
   keywords: [
     "hair transplant cost",
     "hair transplant price india",
@@ -450,20 +451,8 @@ export default async function CostIndexPage() {
                 Don&apos;t rely on generic online estimates. Book a 10-minute free scalp analysis with a certified doctor to confirm your exact graft count and written cost breakdown — with zero obligation.
               </p>
 
-              {/* Trust stats */}
-              <div className="grid grid-cols-2 gap-4">
-                {[
-                  { n: "15+", l: "Years Surgeon Experience" },
-                  { n: "10,000+", l: "Surgeries Done" },
-                  { n: "97%", l: "Graft Survival Rate" },
-                  { n: "4.7 ★", l: "Google Patient Rating" },
-                ].map((s) => (
-                  <div key={s.n} className="bg-[#FAF6F3] rounded-2xl border border-[#F0E6DE] p-4 text-center">
-                    <p className="text-xl md:text-2xl font-bold text-[#e30a17]">{s.n}</p>
-                    <p className="text-xs text-gray-600 mt-1 font-medium">{s.l}</p>
-                  </div>
-                ))}
-              </div>
+              {/* Shared clinic highlights */}
+              <ClinicHighlightsCard variant="light" />
             </div>
 
             <div className="bg-[#FAF6F3] rounded-3xl p-6 sm:p-8 border border-[#F0E6DE]">

@@ -3,17 +3,17 @@ import Link from "next/link";
 import TrackedWhatsAppLink from "@/components/common/TrackedWhatsAppLink";
 
 const highlights = [
-  "Original Turkey Choi Pen — exclusively in India",
-  "Certified doctors perform every surgical step",
-  "97% graft survival rate, far above industry average",
-  "Serving Delhi, Mumbai & Hyderabad since 2012",
+  "Sapphire FUE & Choi Implanter Pen protocols",
+  "Doctor-led consultation and surgical planning",
+  "Structured graft handling and sterile OT hygiene",
+  "Multi-city branches across India",
 ];
 
 const stats = [
-  { num: "12+", label: "Years of Excellence" },
-  { num: "10K+", label: "Successful Procedures" },
-  { num: "97%", label: "Graft Survival Rate" },
-  { num: "4.7★", label: "Google Rating" },
+  { num: "Doctor-Led", label: "Clinical Oversight" },
+  { num: "Sapphire FUE", label: "Precision Technique" },
+  { num: "Sterile OT", label: "Single-Use Tools" },
+  { num: "18 Mo", label: "Follow-Up Support" },
 ];
 
 export default function TurkeySpecialists() {
@@ -62,13 +62,13 @@ export default function TurkeySpecialists() {
                   style={{ background: "var(--accent-gold)" }}
                 />
                 <p className="text-white font-bold text-lg leading-snug">
-                  Turkey's Original Technique — Now in India
+                  Sapphire FUE Hair Restoration
                 </p>
                 <p
                   className="text-xs mt-1"
                   style={{ color: "var(--accent-gold-light)" }}
                 >
-                  Exclusively at Ryan Clinic
+                  At Ryan Clinic
                 </p>
               </div>
             </div>

@@ -3,6 +3,7 @@ import { DBConnection } from "@/lib/db";
 import SurgeryPageModel from "@/models/surgeryPage";
 import PageBanner from "@/components/layouts/pageBanner";
 import ContactForm from "@/components/pages/contactForm";
+import ClinicHighlightsCard from "@/components/common/ClinicHighlightsCard";
 import SurgeryCarouselClient from "./SurgeryCarouselClient";
 import {
   MapPin,
@@ -23,7 +24,7 @@ export const revalidate = 0;
 export const metadata = {
   title: "Hair Transplant Surgery – Advanced FUE & Turkish Technique Procedures | Ryan Clinic",
   description:
-    "Explore hair transplant surgery guides across Delhi & branch clinics. Doctor-led Sapphire FUE & Turkish Technique, 97% graft survival, sterile operating theatres, flexible payment options available.",
+    "Explore doctor-led Sapphire FUE & Turkish Technique hair transplant surgery guides across Delhi and Ryan Clinic branches with sterile operating theatres.",
   keywords: [
     "hair transplant surgery",
     "hair transplant surgery in delhi",
@@ -37,7 +38,7 @@ export const metadata = {
   openGraph: {
     title: "Hair Transplant Surgery – Advanced FUE & Turkish Technique Procedures | Ryan Clinic",
     description:
-      "Doctor-led hair transplant procedures with microscopic precision and 97% graft survival rate.",
+      "Doctor-led Sapphire FUE hair transplant procedures with microscopic channel creation and sterile OT protocols.",
     url: "https://www.clinicryan.com/surgery",
     siteName: "Ryan Clinic",
     locale: "en_IN",
@@ -94,7 +95,7 @@ export default async function SurgeryIndexPage() {
       <PageBanner
         breadcrumb="Surgery Pages"
         title="Hair Transplant Surgery & Treatment Guides"
-        description="Doctor-Led Sapphire FUE & Turkish Technique · Microscopic Channel Creation · 97% Graft Survival · Sterile OT Facilities"
+        description="Doctor-Led Sapphire FUE & Turkish Technique · Microscopic Channel Creation · Sterile OT Facilities · Structured Follow-Up"
         bgImage="/uploads/1752734248947-Hair Transplant 1.jpg"
         alt="Ryan Clinic Hair Transplant Surgery"
       />
@@ -175,19 +176,7 @@ export default async function SurgeryIndexPage() {
                 Book a 1-on-1 consultation with our senior surgeon to determine your exact graft requirements, recommended technique, and transparent price quote.
               </p>
 
-              <div className="grid grid-cols-2 gap-4">
-                {[
-                  { n: "10,000+", l: "Surgeries Conducted" },
-                  { n: "0%", l: "Surgical Infection Rate" },
-                  { n: "97%", l: "Graft Survival Rate" },
-                  { n: "4.7 ★", l: "Patient Satisfaction" },
-                ].map((s) => (
-                  <div key={s.n} className="bg-white rounded-2xl border border-[#F0E6DE] p-4 text-center">
-                    <p className="text-xl md:text-2xl font-bold text-[#e30a17] font-serif">{s.n}</p>
-                    <p className="text-xs text-gray-600 mt-1 font-medium font-sans">{s.l}</p>
-                  </div>
-                ))}
-              </div>
+              <ClinicHighlightsCard variant="light" />
             </div>
 
             <div className="bg-white rounded-3xl p-6 sm:p-8 border border-[#F0E6DE] shadow-sm">

@@ -305,17 +305,14 @@ export default function Testimonials() {
               <div className="flex items-center gap-4">
                 <GoogleLogo />
                 <div>
-                  <div className="flex items-baseline gap-2">
-                    <span
-                      className="text-4xl font-bold"
-                      style={{ color: "var(--text-primary)" }}
-                    >
-                      4.7
-                    </span>
-                    <StarRating rating={5} />
-                  </div>
+                  <p
+                    className="text-lg font-bold"
+                    style={{ color: "var(--text-primary)" }}
+                  >
+                    Patient Experiences
+                  </p>
                   <p className="text-xs mt-0.5" style={{ color: "var(--text-muted)" }}>
-                    Based on 500+ Google Reviews
+                    Shared feedback from clinic consultations &amp; procedures
                   </p>
                 </div>
               </div>
@@ -325,11 +322,11 @@ export default function Testimonials() {
               />
               <div className="flex items-center gap-3">
                 <div className="text-center">
-                  <p className="text-2xl font-bold" style={{ color: "var(--text-primary)" }}>
-                    5K+
+                  <p className="text-base font-bold" style={{ color: "var(--text-primary)" }}>
+                    Sapphire FUE
                   </p>
                   <p className="text-xs" style={{ color: "var(--text-muted)" }}>
-                    Happy Patients
+                    Hair Restoration
                   </p>
                 </div>
                 <div
@@ -337,11 +334,11 @@ export default function Testimonials() {
                   style={{ background: "var(--border-soft)" }}
                 />
                 <div className="text-center">
-                  <p className="text-2xl font-bold" style={{ color: "var(--text-primary)" }}>
-                    98%
+                  <p className="text-base font-bold" style={{ color: "var(--text-primary)" }}>
+                    Follow-Up
                   </p>
                   <p className="text-xs" style={{ color: "var(--text-muted)" }}>
-                    Satisfaction Rate
+                    Recovery Guidance
                   </p>
                 </div>
               </div>
@@ -451,9 +448,7 @@ export default function Testimonials() {
             className="text-sm font-medium text-center sm:text-left"
             style={{ color: "var(--text-secondary)" }}
           >
-            Join{" "}
-            <strong style={{ color: "var(--text-primary)" }}>5,000+</strong>{" "}
-            patients who chose Ryan Clinic for permanent, natural results.
+            Book an in-clinic scalp evaluation at Ryan Clinic to discuss your personalised treatment plan.
           </p>
           <div className="flex flex-wrap gap-3 shrink-0">
             <a

@@ -78,7 +78,7 @@ function PriceCard({ item }) {
   const { num, grafts, min, max, time, featured } = item;
   return (
     <div
-      className="relative p-6 transition-colors hover:bg-[#1e1838] hover:text-white bg-red-50 ease-in-out duration-300"
+      className="group relative p-6 transition-colors hover:bg-[#1e1838] hover:text-white bg-red-50 ease-in-out duration-300"
     >
       {featured && (
         <span className="absolute top-4 right-4 bg-[#e30a17] text-white text-[8px] font-bold tracking-[0.18em] uppercase px-2.5 py-1 rounded-full">
@@ -93,7 +93,7 @@ function PriceCard({ item }) {
       </p>
 
       <p
-        className={`font-semibold text-[15px] leading-snug mb-4 ${playfair.className} text-[#1a1430]}`}
+        className={`font-semibold text-[15px] leading-snug mb-4 transition-colors ${playfair.className} text-[#1a1430] group-hover:text-white`}
       >
         {grafts}
       </p>
@@ -101,12 +101,12 @@ function PriceCard({ item }) {
       <div className="flex items-end justify-between gap-3">
         <div>
           <p
-            className={`text-[20px] font-bold leading-none ${playfair.className} ${featured ? "text-[#FFB3B3]" : "text-[#e30a17]"}`}
+            className={`text-[20px] font-bold leading-none ${playfair.className} ${featured ? "text-[#FFB3B3]" : "text-[#e30a17] group-hover:text-[#FFB3B3]"}`}
           >
             {max}
           </p>
           <p
-            className={`text-[11px] mt-1 ${featured ? "text-white/30" : "text-[#c0b8b0]"}`}
+            className={`text-[11px] mt-1 transition-colors ${featured ? "text-white/30" : "text-[#6b6059] group-hover:text-white/75"}`}
           >
             from {min}
           </p>
@@ -120,7 +120,7 @@ function PriceCard({ item }) {
 export default function CostSection({ city = "Delhi", pricing, sectionTitle, sectionDescription }) {
   const PRICING_DATA = pricing?.length ? pricing : PRICING;
   const title = sectionTitle || "Hair Transplant Cost";
-  const description = sectionDescription || `Hair transplant cost in ${city} at Ryan Clinic starts from ₹40,000 and typically ranges up to ₹3,50,000, depending on graft count and technique (about ₹40–₹120 per graft for doctor-led Sapphire FUE). Your exact cost is confirmed after a free scalp analysis. Contact our team to ask about available payment options.`;
+  const description = sectionDescription || `Hair transplant cost in ${city} at Ryan Clinic depends on graft count, donor density, and the selected technique. The indicative tiers below are for reference only; your exact quote is confirmed after an in-person scalp evaluation. Contact our team to ask about available payment options.`;
   return (
     <section className="py-20 lg:py-24">
       <div className="containerFull px-6 md:px-8">

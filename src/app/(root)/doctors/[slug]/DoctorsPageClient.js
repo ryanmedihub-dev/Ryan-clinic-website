@@ -454,9 +454,9 @@ export default function DoctorPageClient({ data }) {
                         <div className="max-w-4xl mb-12 lg:mb-16">
                             <SectionLabel text={surgeonProfile?.sectionLabel || (doctorCity ? `YOUR DOCTORS IN ${doctorCity.toUpperCase()}` : "YOUR SURGEONS")} />
 
-                            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-[1.18] tracking-tight mt-1 mb-5">
+                            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-[1.18] tracking-tight mt-1 mb-5">
                                 {surgeonProfile?.heading || `Meet Our Hair Transplant Doctors${doctorCity ? ` in ${doctorCity}` : ""}`}
-                            </h1>
+                            </h2>
 
                             {medicalReviewer?.isVerified && medicalReviewer?.reviewerName && (
                                 <div className="mb-5 inline-flex items-center gap-2 bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs px-3.5 py-1.5 rounded-lg font-sans">
@@ -713,9 +713,9 @@ export default function DoctorPageClient({ data }) {
                             <SectionLabel text={surgeonProfile?.sectionLabel || "YOUR SURGEON"} />
 
                             {/* 2. Dynamic heading using doctor's name and relevant designation/location */}
-                            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-[1.18] tracking-tight mt-1 mb-5">
+                            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-[1.18] tracking-tight mt-1 mb-5">
                                 {surgeonProfile?.heading || `Meet ${doctor.name} — Hair Restoration Specialist${doctorCity ? ` in ${doctorCity}` : ""}`}
-                            </h1>
+                            </h2>
 
                             {/* Medical Reviewer Byline (Only if explicitly verified in CMS) */}
                             {medicalReviewer?.isVerified && medicalReviewer?.reviewerName && (
@@ -1256,11 +1256,13 @@ export default function DoctorPageClient({ data }) {
                                     </span>
                                 </div>
 
-                                {/* Floating stat */}
-                                <div className="absolute bottom-4 left-4 bg-white/95 backdrop-blur-md rounded-xl px-3.5 py-2 shadow-lg border border-white">
-                                    <p className="text-xl font-black text-emerald-600 leading-none">{compLeftCard.statValue || doctor.successRate || "97%"}</p>
-                                    <p className="text-[9px] text-gray-500 font-bold uppercase tracking-wider mt-0.5">{compLeftCard.statLabel || "Graft Survival"}</p>
-                                </div>
+                                {/* Floating stat — only shown when provided by verified record */}
+                                {(compLeftCard.statValue || doctor.successRate) && (
+                                  <div className="absolute bottom-4 left-4 bg-white/95 backdrop-blur-md rounded-xl px-3.5 py-2 shadow-lg border border-white">
+                                      <p className="text-xl font-black text-emerald-600 leading-none">{compLeftCard.statValue || doctor.successRate}</p>
+                                      <p className="text-[9px] text-gray-500 font-bold uppercase tracking-wider mt-0.5">{compLeftCard.statLabel || "Clinical Focus"}</p>
+                                  </div>
+                                )}
                             </div>
 
                             {/* Right Content */}

@@ -146,7 +146,7 @@ export default function LocationTreatmentPage({
                 {/* Quick CTAs */}
                 <div className="flex flex-wrap gap-3 pt-2">
                   <Link
-                    href="/book-consult"
+                    href="/book-appointment"
                     className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#D32F2F] hover:bg-[#B80712] text-white text-sm font-semibold transition-colors"
                   >
                     Book Free Scalp Assessment

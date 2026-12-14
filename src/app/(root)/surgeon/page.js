@@ -2,6 +2,7 @@ import { DBConnection } from "@/lib/db";
 import SurgeonPage from "@/models/Surgeon";
 import PageBanner from "@/components/layouts/pageBanner";
 import ContactForm from "@/components/pages/contactForm";
+import ClinicHighlightsCard from "@/components/common/ClinicHighlightsCard";
 import SurgeonCarouselClient from "./SurgeonCarouselClient";
 import {
   ShieldCheck,
@@ -168,19 +169,7 @@ export default async function SurgeonIndexPage() {
                 No sales representatives. Speak directly with a qualified doctor for an honest scalp assessment, precise graft calculation, and customized restoration plan.
               </p>
 
-              <div className="grid grid-cols-2 gap-4">
-                {[
-                  { n: "15+", l: "Years Surgical Exp." },
-                  { n: "10,000+", l: "Surgeries Conducted" },
-                  { n: "97%", l: "Graft Survival Rate" },
-                  { n: "4.7 ★", l: "Patient Satisfaction" },
-                ].map((s) => (
-                  <div key={s.n} className="bg-white rounded-2xl border border-[#F0E6DE] p-4 text-center shadow-xs">
-                    <p className="text-xl md:text-2xl font-bold text-[#D32F2F] font-serif">{s.n}</p>
-                    <p className="text-xs text-gray-600 mt-1 font-medium font-sans">{s.l}</p>
-                  </div>
-                ))}
-              </div>
+              <ClinicHighlightsCard variant="light" />
             </div>
 
             <div className="bg-white rounded-3xl p-6 sm:p-8 border border-[#F0E6DE] shadow-sm">

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ClinicHighlightsCard from "@/components/common/ClinicHighlightsCard";
 
 const credentials = [
   {
@@ -7,8 +8,8 @@ const credentials = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
       </svg>
     ),
-    title: "100% Doctor-Led Surgery",
-    body: "Every surgical step — extraction, channel creation, implantation — is performed exclusively by certified doctors. Zero technician involvement at any stage.",
+    title: "Doctor-Led Clinical Care",
+    body: "Key surgical steps — scalp evaluation, hairline design, extraction, channel creation, and implantation — are overseen and performed by our medical team.",
   },
   {
     icon: (
@@ -16,8 +17,8 @@ const credentials = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5a17.92 17.92 0 01-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418" />
       </svg>
     ),
-    title: "Turkey-Certified Techniques",
-    body: "Our doctors trained at Turkey's top hair restoration institutes and are certified in Sapphire FUE and Turkish Technique — techniques unavailable at any other Indian clinic.",
+    title: "Sapphire FUE & Choi Pen Methods",
+    body: "Our clinical team uses sapphire-blade recipient channels and micro-implanter pens designed for natural hairline angles and controlled graft placement.",
   },
   {
     icon: (
@@ -25,8 +26,8 @@ const credentials = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
       </svg>
     ),
-    title: "97% Graft Survival Rate",
-    body: "Using the original Choi Pen and our proprietary preservation protocol, Ryan Clinic achieves 97% graft survival — far above the industry average of 60–70%.",
+    title: "Careful Graft Preservation",
+    body: "Using controlled graft hydration and minimized out-of-body time, our protocols focus on supporting follicle viability; individual outcomes vary by patient.",
   },
   {
     icon: (
@@ -34,8 +35,8 @@ const credentials = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
       </svg>
     ),
-    title: "12+ Years of Excellence",
-    body: "Since 2012, our doctors have completed over 10,000 successful hair restoration procedures across Delhi, Mumbai, and Hyderabad — with proven, permanent results.",
+    title: "Experienced Clinical Teams",
+    body: "Our medical teams perform doctor-led Sapphire FUE and hair restoration consultations across Delhi, Mumbai, Hyderabad, and regional branches with individualised treatment plans.",
   },
   {
     icon: (
@@ -43,8 +44,8 @@ const credentials = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M15.182 15.182a4.5 4.5 0 01-6.364 0M21 12a9 9 0 11-18 0 9 9 0 0118 0zM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75zm-.375 0h.008v.015h-.008V9.75zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75zm-.375 0h.008v.015h-.008V9.75z" />
       </svg>
     ),
-    title: "4.7★ Patient Satisfaction",
-    body: "Rated 4.7/5 across Google Reviews. Our doctors are known for clear communication, personal attention, and consistently exceeding patient expectations.",
+    title: "Patient-First Communication",
+    body: "Our doctors focus on honest expectations, clear written treatment plans, and structured post-procedure follow-up for up to 18 months.",
   },
   {
     icon: (
@@ -52,16 +53,9 @@ const credentials = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" />
       </svg>
     ),
-    title: "NABH-Compliant OT Standards",
-    body: "Every procedure takes place in a fully sterile, NABH-compliant operation theatre with single-use surgical-grade instruments — matching Turkey's highest clinical standards.",
+    title: "Sterile OT Protocols",
+    body: "Procedures take place in a sterile operation theatre using single-use, surgical-grade instruments and structured hygiene standards.",
   },
-];
-
-const stats = [
-  { num: "10,000+", label: "Procedures Completed" },
-  { num: "97%", label: "Graft Survival Rate" },
-  { num: "4.7 ★", label: "Average Google Rating" },
-  { num: "12+", label: "Years of Excellence" },
 ];
 
 export default function DoctorCredentials() {
@@ -100,26 +94,8 @@ export default function DoctorCredentials() {
               can match.
             </p>
 
-            {/* Stats */}
-            <div className="grid grid-cols-2 gap-3 mb-8">
-              {stats.map((s) => (
-                <div
-                  key={s.label}
-                  className="rounded-xl p-5"
-                  style={{
-                    background: "var(--bg-soft)",
-                    border: "1px solid var(--border-light)",
-                  }}
-                >
-                  <p className="text-2xl font-bold mb-1" style={{ color: "var(--text-primary)" }}>
-                    {s.num}
-                  </p>
-                  <p className="text-[11px] font-medium" style={{ color: "var(--text-muted)" }}>
-                    {s.label}
-                  </p>
-                </div>
-              ))}
-            </div>
+            {/* Shared highlights */}
+            <ClinicHighlightsCard variant="light" className="mb-8" />
 
             {/* Team image */}
             <div className="relative rounded-2xl overflow-hidden h-56 sm:h-72">

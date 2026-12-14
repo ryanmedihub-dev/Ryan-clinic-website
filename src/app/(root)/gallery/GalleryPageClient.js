@@ -46,6 +46,24 @@ function BeforeAfterSlider({ src, afterSrc, alt, className = "" }) {
   // Touch: require touch-start then move (standard drag UX on mobile)
   const handleTouchStart = () => setIsTouchDragging(true);
 
+  // Keyboard: allow full accessible control of the comparison slider
+  const handleKeyDown = (e) => {
+    const step = e.shiftKey ? 10 : 5;
+    if (e.key === "ArrowLeft" || e.key === "ArrowDown") {
+      e.preventDefault();
+      setSliderVal((prev) => Math.max(0, prev - step));
+    } else if (e.key === "ArrowRight" || e.key === "ArrowUp") {
+      e.preventDefault();
+      setSliderVal((prev) => Math.min(100, prev + step));
+    } else if (e.key === "Home") {
+      e.preventDefault();
+      setSliderVal(0);
+    } else if (e.key === "End") {
+      e.preventDefault();
+      setSliderVal(100);
+    }
+  };
+
   useEffect(() => {
     const handleTouchEnd = () => setIsTouchDragging(false);
     const handleTouchMove = (e) => {
@@ -70,9 +88,17 @@ function BeforeAfterSlider({ src, afterSrc, alt, className = "" }) {
   return (
     <div
       ref={containerRef}
-      className={`relative overflow-hidden select-none cursor-ew-resize bg-stone-950 ${className}`}
+      role="slider"
+      tabIndex={0}
+      aria-label={alt ? `Before and after comparison: ${alt}` : "Before and after image comparison slider"}
+      aria-valuemin={0}
+      aria-valuemax={100}
+      aria-valuenow={Math.round(sliderVal)}
+      aria-valuetext={`${Math.round(sliderVal)}% before image visible`}
+      className={`relative overflow-hidden select-none cursor-ew-resize bg-stone-950 focus-visible:outline-2 focus-visible:outline-red-600 focus-visible:outline-offset-2 ${className}`}
       onMouseMove={handleMouseMove}
       onTouchStart={handleTouchStart}
+      onKeyDown={handleKeyDown}
     >
       {/* Before Layer — left half */}
       <div
@@ -242,7 +268,7 @@ export function LeadForm() {
       >
         {loading ? "Submitting…" : "Book Consultation"}
       </button>
-      <p className="text-[10px] text-gray-400 text-center">No obligation. 18 months free follow-up included.</p>
+      <p className="text-[10px] text-gray-400 text-center">No obligation. Post-procedure follow-up guidance included.</p>
     </form>
   );
 }
@@ -333,6 +359,7 @@ export default function GalleryPageClient({ initialData = null }) {
       <div className="bg-[#FAF9F6] min-h-screen">
         <div className="h-64 bg-stone-200 animate-pulse" />
         <div className="container mx-auto px-4 py-16 max-w-7xl">
+          <h1 className="sr-only">Hair Transplant Before &amp; After Results Gallery</h1>
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
             {[...Array(6)].map((_, i) => (
               <div key={i} className="bg-stone-200 animate-pulse rounded-2xl h-64" />
@@ -406,14 +433,14 @@ export default function GalleryPageClient({ initialData = null }) {
           <div className="grid lg:grid-cols-2 gap-8 md:gap-12 items-center">
             <div>
               <SectionLabel label="Real Patient Results" />
-              <h1 className="text-2xl  sm:text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight mb-4 md:mb-6 break-words">
+              <h2 className="text-2xl  sm:text-4xl md:text-5xl font-extrabold text-gray-900 tracking-tight leading-tight mb-4 md:mb-6 break-words">
                 {gallery.heroSection?.title || (
                   <>
                     Hair Transplant Before &amp; After —{" "}
                     <span className="text-[#D32F2F]">Real Patient Results Gallery</span>
                   </>
                 )}
-              </h1>
+              </h2>
               <p className="text-gray-600  text-sm sm:text-base leading-relaxed mb-3 md:mb-4">
                 {gallery.heroSection?.description || "Real, unedited hair transplant before and after results from patients at Ryan Clinic."}
               </p>
@@ -423,7 +450,7 @@ export default function GalleryPageClient({ initialData = null }) {
 
               {/* Badges list */}
               <div className="flex flex-wrap gap-2 mb-6 md:mb-8">
-                {["Doctor-led", "97% Graft Survival", "Natural Hairlines", "Real Consented Results"].map((badge) => (
+                {["Scalp Evaluation", "Sapphire FUE", "Natural Hairlines", "Individual Results Vary"].map((badge) => (
                   <span key={badge} className="inline-flex items-center gap-1.5 bg-red-50 text-red-600 border border-red-100 rounded-full px-3 py-1 md:px-4 md:py-1.5 text-xs font-semibold">
                     <span className="w-1.5 h-1.5 rounded-full bg-red-600" />
                     {badge}

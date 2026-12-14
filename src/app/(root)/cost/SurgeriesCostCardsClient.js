@@ -13,11 +13,11 @@ const SURGERIES_DATA = [
     totalRange: "₹55,000 – ₹3,50,000",
     image: "/uploads/1752733322451-Hair Transplant 4.jpg",
     description:
-      "Gold-standard Sapphire FUE using micro-sapphire blades for microscopic channels, maximum density & zero linear scars.",
+      "Sapphire FUE using micro-sapphire blades for fine recipient channels, natural hairline direction, and minimal linear scarring.",
     features: [
-      "Certified doctor performs procedure",
+      "Doctor-led clinical procedure",
       "Sapphire micro-blades for precision",
-      "97% graft survival rate guaranteed",
+      "Controlled graft hydration & careful handling",
     ],
     whatsappText: "Hi,%20I%20want%20to%20know%20more%20about%20Sapphire%20FUE%20cost%20at%20Ryan%20Clinic",
   },
@@ -29,7 +29,7 @@ const SURGERIES_DATA = [
     totalRange: "₹60,000 – ₹3,60,000",
     image: "/uploads/1752734248947-Hair Transplant 1.jpg",
     description:
-      "Direct Hair Implantation using Choi Implanter Pens for 100% control over hair direction, angle & density.",
+      "Direct Hair Implantation using Choi Implanter Pens for precise control over hair direction, angle, and placement.",
     features: [
       "Direct implanter pen insertion",
       "Zero prior channel slitting needed",

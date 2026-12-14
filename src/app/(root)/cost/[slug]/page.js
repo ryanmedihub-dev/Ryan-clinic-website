@@ -258,27 +258,41 @@ export async function generateMetadata({ params }) {
   const costTitle =
     (typeof page.title === "string" && page.title.trim()) ||
     (city ? `Hair Transplant Cost in ${city}` : "Hair Transplant Cost");
+  const rawSeoTitle = seo.metaTitle || page.title || "Hair Treatment Cost - Ryan Clinic";
+  let resolvedSeoTitle = rawSeoTitle;
+  if (city && hasConflictingCity(rawSeoTitle, city)) {
+    const conflicting = KNOWN_CITIES.find(
+      (item) =>
+        item.name.toLowerCase() !== city.toLowerCase() &&
+        new RegExp(`\\b${item.key}\\b`, "i").test(rawSeoTitle)
+    );
+    resolvedSeoTitle = conflicting
+      ? rawSeoTitle.replace(new RegExp(`\\b${conflicting.key}\\b`, "ig"), city)
+      : isPrpMeta
+        ? `PRP Hair Treatment Cost in ${city} | Ryan Clinic`
+        : `FUE Hair Transplant Cost in ${city} 2026 | Ryan Clinic`;
+  }
   const metaDescription =
     (typeof seo.metaDescription === "string" && seo.metaDescription.trim()) ||
     (typeof page.hero?.pricingLine === "string" && page.hero.pricingLine.trim()) ||
     `Compare ${costTitle} at Ryan Clinic. Explore procedure planning, transparent cost factors, and doctor-led care.`;
 
   return {
-    title: seo.metaTitle || page.title || "Hair Treatment Cost - Ryan Clinic",
+    title: resolvedSeoTitle,
     description: metaDescription,
     alternates: { canonical: canonicalUrl },
     openGraph: {
-      title: seo.metaTitle || page.title,
+      title: resolvedSeoTitle,
       description: metaDescription,
       url: canonicalUrl,
       siteName: "Ryan Clinic",
       locale: "en_IN",
       type: "website",
-      images: [{ url: ogImgUrl, width: 1200, height: 630, alt: page.title }],
+      images: [{ url: ogImgUrl, width: 1200, height: 630, alt: resolvedSeoTitle }],
     },
     twitter: {
       card: "summary_large_image",
-      title: seo.metaTitle || page.title,
+      title: resolvedSeoTitle,
       description: metaDescription,
       images: [ogImgUrl],
     },

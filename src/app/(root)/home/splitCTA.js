@@ -26,16 +26,16 @@ export function SplitCTA() {
               </h2>
 
               <p className="text-sm text-gray-500 leading-relaxed mb-7">
-                Turkey's exclusive Sapphire FUE, 5,000+ patients, 4.7★ Google
-                rating. Get your free scalp analysis, exact graft count &amp;
-                cost breakdown — zero obligation.
+                Schedule an in-clinic scalp evaluation for Sapphire FUE hair
+                restoration, personalised graft planning, and a written cost
+                breakdown — with no obligation.
               </p>
 
-              {/* Mini stats */}
+              {/* Mini highlights */}
               <div className="flex gap-6 mb-7">
                 {[
-                  { num: "12+", label: "Years" },
-                  { num: "4.7★", label: "Rating" },
+                  { num: "Sapphire FUE", label: "Precision Technique" },
+                  { num: "Follow-Up", label: "Recovery Guidance" },
                 ].map((s) => (
                   <div key={s.label}>
                     <p className="text-xl font-bold text-[#D32F2F]">{s.num}</p>

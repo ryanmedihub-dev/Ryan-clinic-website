@@ -9,27 +9,27 @@ import Service3 from "../../../../public/uploads/service-three.jpg";
 
 const cards = [
   {
-    title: "Turkey's Best Technique",
+    title: "Sapphire FUE Technique",
     description:
-      "We bring Turkey's most advanced hair restoration methods to India, delivering precise, natural-looking results that set us apart.",
+      "We use sapphire-blade recipient-channel creation and micro-punch extraction for precise hairline design and natural-looking direction.",
     image: Service1,
   },
   {
-    title: "97% Graft Survival",
+    title: "Careful Graft Handling",
     description:
-      "Our graft survival rate reaches 97% — nearly double the industry average — ensuring every follicle grows into permanent, healthy hair.",
+      "Minimizing out-of-body time and maintaining controlled hydration helps protect follicle viability; individual outcomes vary by patient.",
     image: Service2,
   },
   {
-    title: "Completely Pain-Free",
+    title: "Local Anaesthesia Comfort",
     description:
-      "Using ultra-fine 1mm instruments in a sterile environment, our procedures are comfortable and safe, performed by certified doctors only.",
+      "Procedures are performed under local anaesthesia in a sterile clinical setting by our medical team to keep discomfort manageable.",
     image: Service3,
   },
   {
-    title: "12 Years Strong",
+    title: "Structured Follow-Up Care",
     description:
-      "Trusted by thousands of patients across Delhi, Mumbai, and Hyderabad, Ryan Clinic has built its reputation on consistent, lasting results.",
+      "From initial scalp evaluation to post-procedure check-ins across our branches, our clinical team guides every stage of recovery.",
     image: Service1,
   },
 ];

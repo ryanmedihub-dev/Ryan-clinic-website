@@ -77,6 +77,9 @@ const STATIC_PAGES = [
   { url: "/refund-policy",                  priority: 0.3, changeFrequency: "yearly",  lastModified: "2026-07-10T05:11:52.000Z" },
   // Standalone treatment pages not stored as CMS services
   { url: "/prp-hair-loss-treatment-in-delhi", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-07-29T05:03:37.000Z" },
+  { url: "/treatments/hair-fall-loss-treatment-in-hyderabad", priority: 0.8, changeFrequency: "weekly", lastModified: "2026-12-07T06:22:00.000Z" },
+  { url: "/treatments/hair-fall-loss-treatment-in-gurgaon", priority: 0.8, changeFrequency: "weekly", lastModified: "2026-12-07T06:22:00.000Z" },
+  { url: "/treatments/hair-fall-loss-treatment-in-noida", priority: 0.8, changeFrequency: "weekly", lastModified: "2026-12-07T06:22:00.000Z" },
   // Public lead-generation page (unlocked for indexing Nov 6, 2026)
   { url: "/book-appointment",               priority: 0.9, changeFrequency: "monthly", lastModified: "2026-11-06T11:00:00.000Z" },
 ];

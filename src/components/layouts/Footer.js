@@ -9,6 +9,7 @@ import Link from "next/link";
 import Logo from "../../../public/uploads/logo-2.png";
 import FooterCallbackForm from "@/components/pages/FooterCallbackForm";
 import TrackedWhatsAppLink from "@/components/common/TrackedWhatsAppLink";
+import ClinicHighlightsCard from "@/components/common/ClinicHighlightsCard";
 
 const services = [
   { label: "Turkey Sapphire FUE", href: "/fue-hair-transplant" },
@@ -89,7 +90,7 @@ export default function Footer() {
             <span style={{ color: "#FFD700", fontSize: "1rem" }}>★★★★★</span>
             <span>4.7 Google Rating</span>
             <span className="hidden sm:block opacity-40">·</span>
-            <span className="hidden sm:block">Based on 1,000+ Reviews</span>
+            <span className="hidden sm:block">Based on 2,000+ Reviews</span>
           </div>
           <div className="flex items-center gap-5">
             <a
@@ -159,44 +160,14 @@ export default function Footer() {
               className="text-sm leading-relaxed mb-8"
               style={{ color: "#9ca3af" }}
             >
-              Ryan Clinic is India's premier hair transplant centre, exclusively
-              specialising in Turkey Sapphire FUE — the same technique that made
-              Turkey the world's hair transplant capital. Certified doctors,
-              97% graft survival, and transparent pricing Across Delhi, Mumbai,
-              Hyderabad, Gurgaon, Noida and major cities of India.
+              Ryan Clinic offers doctor-led Sapphire FUE hair restoration and
+              clinical hair-loss treatments across Delhi, Mumbai, Hyderabad,
+              Gurgaon, Noida, and other major cities in India, with transparent
+              consultation and structured post-procedure follow-up.
             </p>
 
             {/* Trust badges */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8">
-              {[
-                { num: "97%", label: "Graft Survival" },
-                { num: "5K+", label: "Patients" },
-                { num: "12+", label: "Years" },
-                { num: "4.7★", label: "Google Rating" },
-              ].map((s) => (
-                <div
-                  key={s.label}
-                  className="flex flex-col items-center justify-center py-3 px-2 rounded-xl text-center"
-                  style={{
-                    background: "#1a1a1a",
-                    border: "1px solid rgba(255,255,255,0.06)",
-                  }}
-                >
-                  <span
-                    className="text-lg font-bold"
-                    style={{ color: "var(--accent-gold)" }}
-                  >
-                    {s.num}
-                  </span>
-                  <span
-                    className="text-[10px] mt-0.5"
-                    style={{ color: "#6b7280" }}
-                  >
-                    {s.label}
-                  </span>
-                </div>
-              ))}
-            </div>
+            <ClinicHighlightsCard variant="dark" className="mb-8" />
 
             {/* Social links */}
             <div className="flex flex-wrap gap-3">
@@ -408,7 +379,7 @@ export default function Footer() {
                   Hours
                 </p>
                 <p className="text-sm" style={{ color: "#9ca3af" }}>
-                  Mon – Sat: 9:00 AM – 7:00 PM
+                  Mon – Sun: 9:00 AM – 7:00 PM
                 </p>
               </li>
               <li className="pt-2">
@@ -528,7 +499,7 @@ export default function Footer() {
           .
         </p>
         <p className="text-xs text-center mt-2" style={{ color: "#4b5563" }}>
-          India's only Turkey Sapphire FUE Hair Transplant Clinic
+          Sapphire FUE Hair Restoration Clinics
         </p>
         <p className="text-xs text-center mt-2" style={{ color: "#4b5563" }}>
           © 2025 Ryan Clinic — All Rights Reserved.{" "}

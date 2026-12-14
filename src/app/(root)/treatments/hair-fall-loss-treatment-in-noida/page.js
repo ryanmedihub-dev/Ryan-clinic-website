@@ -160,7 +160,7 @@ export default function NoidaTreatmentPage() {
         {
           question: "How can I book a hair fall consultation in Noida?",
           answer:
-            "You can submit the consultation form on this page, book via /book-consult, or call +91-9911111247 during clinic hours (Mon – Sat: 9:00 AM – 7:00 PM).",
+            "You can submit the consultation form on this page, book via /book-appointment, or call +91-9911111247 during clinic hours (Mon – Sat: 9:00 AM – 7:00 PM).",
         },
       ]}
     />

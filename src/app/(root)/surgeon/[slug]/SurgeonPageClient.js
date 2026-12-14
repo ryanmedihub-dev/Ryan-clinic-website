@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
 import useTrackCTA from "@/lib/useTrackCTA";
+import ClinicHighlightsCard from "@/components/common/ClinicHighlightsCard";
 import {
     Scissors,
     Sparkles,
@@ -293,22 +294,19 @@ export default function SurgeonPageClient({ pageData, slug }) {
                                     ))}
                             </ul>
 
-                            {/* Stats row (4 cards) */}
-                            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8">
-                                {(pageData?.leadSurgeon?.stats?.length
-                                    ? pageData.leadSurgeon.stats.map(s => ({ num: s.value, label: s.label }))
-                                    : [
-                                        { num: "15+", label: "Years Experience" },
-                                        { num: "5,000+", label: "Procedures" },
-                                        { num: "AIIMS", label: "MBBS" },
-                                        { num: "Turkey", label: "FUE Certified" },
-                                    ]).map((s, idx) => (
+                            {/* Stats row (DB-backed if available, otherwise shared neutral highlights) */}
+                            {pageData?.leadSurgeon?.stats?.length ? (
+                                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8">
+                                    {pageData.leadSurgeon.stats.map((s, idx) => (
                                         <div key={idx} className="rounded-xl p-3.5 sm:p-4 text-center bg-white border border-gray-100 shadow-2xs">
-                                            <p className="text-xl sm:text-2xl font-black text-gray-900">{s.num}</p>
+                                            <p className="text-xl sm:text-2xl font-black text-gray-900">{s.value}</p>
                                             <p className="text-[11px] font-medium mt-0.5 text-gray-500">{s.label}</p>
                                         </div>
                                     ))}
-                            </div>
+                                </div>
+                            ) : (
+                                <ClinicHighlightsCard variant="light" className="mb-8" />
+                            )}
 
                             {/* CTA buttons */}
                             <div className="flex flex-wrap items-center gap-3">
@@ -500,23 +498,11 @@ export default function SurgeonPageClient({ pageData, slug }) {
                             </h2>
 
                             <p className="text-gray-500 text-sm md:text-[15px] leading-relaxed mb-6 max-w-md">
-                                {pageData?.whyClinic?.description || `Among the many options for a hair transplant surgeon in ${cityName}, here's what makes ${leadSurgeonName} at Ryan Clinic the choice of 5,000+ patients.`}
+                                {pageData?.whyClinic?.description || `When comparing hair transplant options in ${cityName}, consider clinical planning, hairline design, hygiene, and aftercare with ${leadSurgeonName} at Ryan Clinic.`}
                             </p>
 
-                            {/* Smaller, compact stat cards */}
-                            <div className="grid grid-cols-2 gap-2.5 mb-6">
-                                {[
-                                    { num: "5,000+", label: "Patients Treated" },
-                                    { num: "97%", label: "Graft Survival Rate" },
-                                    { num: "₹40,000", label: "Starting Price" },
-                                    { num: "18 Months", label: "Follow-Up Support" },
-                                ].map((s) => (
-                                    <div key={s.label} className="bg-white border border-gray-100 rounded-lg p-2.5 flex flex-col gap-0.5 shadow-2xs">
-                                        <span className="text-lg font-extrabold text-gray-900">{s.num}</span>
-                                        <span className="text-[10px] text-gray-400 font-bold tracking-wide uppercase">{s.label}</span>
-                                    </div>
-                                ))}
-                            </div>
+                            {/* Shared highlights card */}
+                            <ClinicHighlightsCard variant="light" className="mb-6" />
 
                             {/* Clinic image */}
                             <div className="relative rounded-2xl overflow-hidden h-80 sm:h-96 lg:h-[400px] shadow-md border border-gray-100">
@@ -529,7 +515,7 @@ export default function SurgeonPageClient({ pageData, slug }) {
                                 <div className="absolute inset-y-0 left-0 w-1 bg-[#D32F2F]" />
                                 <div className="absolute bottom-0 inset-x-0 p-5">
                                     <span className="block w-6 h-0.5 mb-2 rounded-full bg-yellow-400/80" />
-                                    <p className="text-base font-extrabold text-white leading-snug">Trusted By 5,000+ Patients</p>
+                                    <p className="text-base font-extrabold text-white leading-snug">Personalised Hair Restoration Care</p>
                                     <p className="text-xs text-white/70 mt-0.5">{cityName} Hair Transplant Specialists</p>
                                 </div>
                             </div>
@@ -1678,22 +1664,8 @@ export default function SurgeonPageClient({ pageData, slug }) {
                                 {pageData?.faq?.description || `Everything you need to know about choosing the right hair transplant surgeon in ${cityName} — credentials, technique, cost, and results. Still have a question? Our surgeon answers within 24 hours.`}
                             </p>
 
-                            {/* Stats card */}
-                            <div className="rounded-2xl p-6 mb-6 bg-white border border-gray-100">
-                                <div className="grid grid-cols-2 gap-5">
-                                    {[
-                                        { num: "97%", label: "Graft Survival Rate" },
-                                        { num: "4.7★", label: "Google Rating" },
-                                        { num: "5K+", label: "Happy Patients" },
-                                        { num: "Ask", label: "Payment Options" },
-                                    ].map((s) => (
-                                        <div key={s.label}>
-                                            <p className="text-2xl font-bold text-gray-900">{s.num}</p>
-                                            <p className="text-[11px] font-medium mt-0.5 text-gray-400">{s.label}</p>
-                                        </div>
-                                    ))}
-                                </div>
-                            </div>
+                            {/* Shared highlights card */}
+                            <ClinicHighlightsCard variant="light" className="mb-6" />
 
                             {/* CTA button */}
                             <a

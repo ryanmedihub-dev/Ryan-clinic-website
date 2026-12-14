@@ -30,19 +30,19 @@ const DEFAULT_DOCTORS = [
     location: "Delhi Clinic (Pitampura)",
     city: "Delhi",
     experience: "15+ Yrs",
-    procedures: "7,500+",
-    rating: "4.7 ★",
-    survivalRate: "97%",
+    procedures: "—",
+    rating: "—",
+    survivalRate: "—",
     image: "/uploads/turkey-doctor.jpg",
     slug: "hair-transplant-surgeon-in-delhi",
     targetHref: "/surgeon/hair-transplant-surgeon-in-delhi",
-    about: "Dr. Aman Singh Gosain is a renowned Plastic & Reconstructive Surgeon with over 15 years of dedicated hair restoration experience. Trained in Turkey's advanced Sapphire FUE & Turkish Technique.",
+    about: "Dr. Aman Singh Gosain is a Plastic & Reconstructive Surgeon focusing on hair restoration and Sapphire FUE techniques.",
     specializations: ["Sapphire FUE", "Turkish Technique", "Beard & Eyebrow Transplant"],
     highlights: [
-      "100% Doctor-Led Surgery (Zero technician handover)",
-      "Turkey Sapphire FUE & Turkish Technique Certified",
-      "Microscopic hairline design tailored to facial structure",
-      "Comprehensive 18-Month Post-Op Recovery Care",
+      "Personalised surgical planning and hairline design",
+      "Sapphire FUE and micro-channel techniques",
+      "Individualised donor and graft assessment",
+      "Structured post-procedure recovery guidance",
     ],
   },
   {
@@ -54,19 +54,19 @@ const DEFAULT_DOCTORS = [
     location: "Mumbai Clinic (Andheri)",
     city: "Mumbai",
     experience: "12+ Yrs",
-    procedures: "5,000+",
-    rating: "4.7 ★",
-    survivalRate: "97%",
+    procedures: "—",
+    rating: "—",
+    survivalRate: "—",
     image: "/uploads/about-one.jpg",
     slug: "dr-pranendra-singh",
     targetHref: "/doctors/dr-pranendra-singh",
-    about: "Specializing in dense-packing Bio-FUE and facial hair transplantation. AIIMS qualified with over 5,000 surgeries performed with extreme hairline precision.",
+    about: "Specializing in Bio-FUE density planning and facial hair transplantation with a focus on natural hairline design.",
     specializations: ["Bio-FUE Density", "Facial Hair Transplant", "Donor Area Recovery"],
     highlights: [
       "AIIMS & PGIMER Qualified Plastic Surgeon",
-      "Specialist in Bio-FUE & High-Density Grafts",
-      "Pioneer in Pain-Free Local Anesthesia Protocol",
-      "Comprehensive 18-Month Post-Op Recovery Care",
+      "Specialist in Bio-FUE & Density Planning",
+      "Local anaesthesia comfort protocols",
+      "Structured post-procedure recovery guidance",
     ],
   },
   {
@@ -78,19 +78,19 @@ const DEFAULT_DOCTORS = [
     location: "Hyderabad Clinic (Banjara Hills)",
     city: "Hyderabad",
     experience: "14+ Yrs",
-    procedures: "6,200+",
-    rating: "4.8 ★",
-    survivalRate: "97%",
+    procedures: "—",
+    rating: "—",
+    survivalRate: "—",
     image: "/uploads/service-two.jpg",
     slug: "dr-rk-sharma",
     targetHref: "/doctors/dr-rk-sharma",
-    about: "Active member of ISHRS. Known for microscopic natural graft angulation and long-term donor preservation strategies.",
+    about: "Active member of ISHRS. Known for natural graft angulation and long-term donor preservation strategies.",
     specializations: ["ISHRS Micro-FUE", "Crown Density Restoration", "Graft Longevity Care"],
     highlights: [
       "Active ISHRS International Member",
-      "Expert in Donor Area Protection & Graft Longevity",
-      "Micro-incisions using 0.7mm Sapphire Blades",
-      "Comprehensive 18-Month Post-Op Recovery Care",
+      "Focus on donor area preservation",
+      "Micro-incisions using fine sapphire blades",
+      "Structured post-procedure recovery guidance",
     ],
   },
 ];
@@ -350,19 +350,19 @@ export default function DoctorCarouselClient({ initialDoctors = [] }) {
 
                     <div className="bg-[#FAF6F3] p-2.5 rounded-xl border border-[#F0E6DE] text-center overflow-hidden flex flex-col justify-center items-center">
                       <span className="text-base sm:text-lg font-black text-emerald-700 block leading-tight truncate max-w-full font-sans">
-                        {activeDoc.survivalRate || "97%"}
+                        {activeDoc.survivalRate || "—"}
                       </span>
                       <span className="text-[9.5px] font-bold text-gray-500 uppercase tracking-wider block mt-1 leading-none truncate max-w-full font-sans">
-                        Graft Survival
+                        Graft Care
                       </span>
                     </div>
 
                     <div className="bg-[#FAF6F3] p-2.5 rounded-xl border border-[#F0E6DE] text-center overflow-hidden flex flex-col justify-center items-center">
                       <span className="text-base sm:text-lg font-black text-amber-700 block leading-tight truncate max-w-full font-sans">
-                        {activeDoc.rating || "4.7 ★"}
+                        {activeDoc.rating || "—"}
                       </span>
                       <span className="text-[9.5px] font-bold text-gray-500 uppercase tracking-wider block mt-1 leading-none truncate max-w-full font-sans">
-                        Patient Rating
+                        Patient Feedback
                       </span>
                     </div>
                   </div>

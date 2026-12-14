@@ -112,13 +112,6 @@ export default function SchemaMarkup() {
               { "@type": "MedicalProcedure", name: "Female Hair Transplant" },
               { "@type": "MedicalProcedure", name: "PRP Treatment" },
             ],
-            aggregateRating: {
-              "@type": "AggregateRating",
-              ratingValue: "4.7",
-              reviewCount: "1000",
-              bestRating: "5",
-              worstRating: "1",
-            },
             parentOrganization: {
               "@id": "https://www.clinicryan.com/#organization",
             },
@@ -170,13 +163,6 @@ export default function SchemaMarkup() {
               { "@type": "MedicalProcedure", name: "Female Hair Transplant" },
               { "@type": "MedicalProcedure", name: "PRP Treatment" },
             ],
-            aggregateRating: {
-              "@type": "AggregateRating",
-              ratingValue: "4.7",
-              reviewCount: "500",
-              bestRating: "5",
-              worstRating: "1",
-            },
             parentOrganization: {
               "@id": "https://www.clinicryan.com/#organization",
             },
@@ -228,13 +214,6 @@ export default function SchemaMarkup() {
               { "@type": "MedicalProcedure", name: "Female Hair Transplant" },
               { "@type": "MedicalProcedure", name: "PRP Treatment" },
             ],
-            aggregateRating: {
-              "@type": "AggregateRating",
-              ratingValue: "4.7",
-              reviewCount: "300",
-              bestRating: "5",
-              worstRating: "1",
-            },
             parentOrganization: {
               "@id": "https://www.clinicryan.com/#organization",
             },

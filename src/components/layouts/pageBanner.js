@@ -151,7 +151,7 @@ export default function PageBanner({
     ? "Clinical Dermatology & Skin Rejuvenation"
     : isAlopecia
     ? "Clinical Hair Loss & Alopecia Evaluation"
-    : "India's Only Turkey Sapphire FUE";
+    : "Doctor-Led Sapphire FUE Hair Restoration";
 
   const activeBadgeText = badgeText || defaultBadgeText;
 

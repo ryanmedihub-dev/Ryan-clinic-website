@@ -1238,12 +1238,11 @@ const costPageSchema = new Schema(
   }
 );
 
-costPageSchema.pre("validate", function (next) {
+costPageSchema.pre("validate", function () {
   const validTypes = ["hair-transplant", "prp", "dhi", "beard-transplant", "other"];
   if (!this.pageType || !validTypes.includes(this.pageType)) {
     this.pageType = "hair-transplant";
   }
-  next();
 });
 
 /* ==============================================================================

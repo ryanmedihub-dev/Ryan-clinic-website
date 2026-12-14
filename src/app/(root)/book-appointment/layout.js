@@ -1,7 +1,7 @@
 export const metadata = {
   title: "Book a Hair Transplant Appointment | Ryan Clinic",
   description:
-    "Book your appointment at Ryan Clinic — India's only Turkey Sapphire FUE hair transplant clinic. Choose your preferred location, date, and time.",
+    "Book your hair transplant consultation at Ryan Clinic. Choose your preferred branch location, date, and appointment time.",
   alternates: {
     canonical: "https://www.clinicryan.com/book-appointment",
   },

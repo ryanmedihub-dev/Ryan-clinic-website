@@ -211,14 +211,14 @@ export default function PRPPageClient() {
             </div>
 
             <div className="bg-[#FAF9F6] border border-gray-200 rounded-2xl p-5 text-center hover:border-[#D32F2F]/40 transition-all">
-              <span className="text-3xl font-extrabold text-[#D32F2F] block mb-1">
-                10,000+
+              <span className="text-2xl font-extrabold text-[#D32F2F] block mb-1">
+                In-Clinic
               </span>
               <span className="text-xs font-semibold text-gray-700 uppercase tracking-wider block">
-                Procedures Done
+                Clinical Care
               </span>
               <span className="text-[11px] text-gray-500 mt-1 block">
-                Doctor-led clinical care
+                Personalised PRP sessions
               </span>
             </div>
 
@@ -1485,16 +1485,16 @@ export default function PRPPageClient() {
 
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 border-t border-gray-100 pt-6">
                   <div>
-                    <span className="block font-extrabold text-[#D32F2F] text-xl">15+</span>
-                    <span className="text-xs text-gray-600">Years Experience</span>
+                    <span className="block font-extrabold text-[#D32F2F] text-lg">Diagnosis First</span>
+                    <span className="text-xs text-gray-600">Root-Cause Evaluation</span>
                   </div>
                   <div>
-                    <span className="block font-extrabold text-[#D32F2F] text-xl">10,000+</span>
-                    <span className="text-xs text-gray-600">Surgeries &amp; PRP</span>
+                    <span className="block font-extrabold text-[#D32F2F] text-lg">Tailored Plan</span>
+                    <span className="text-xs text-gray-600">Individual Assessment</span>
                   </div>
                   <div>
-                    <span className="block font-extrabold text-[#D32F2F] text-xl">100%</span>
-                    <span className="text-xs text-gray-600">Doctor Performed</span>
+                    <span className="block font-extrabold text-[#D32F2F] text-lg">Follow-Up</span>
+                    <span className="text-xs text-gray-600">Recovery Guidance</span>
                   </div>
                 </div>
               </div>

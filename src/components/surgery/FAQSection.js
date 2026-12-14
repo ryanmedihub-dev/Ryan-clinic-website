@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import useTrackCTA from "@/lib/useTrackCTA";
+import ClinicHighlightsCard from "@/components/common/ClinicHighlightsCard";
 
 const WA =
     "https://api.whatsapp.com/send?phone=+919217958539&text=Hi,%20I%20have%20a%20question%20about%20hair%20transplant%20surgery";
@@ -52,38 +53,8 @@ export default function FAQSection({
                             {description}
                         </p>
 
-                        {/* Stats */}
-                        <div
-                            className="rounded-2xl p-6 mb-6"
-                            style={{
-                                background: "var(--bg-card)",
-                                border: "1px solid var(--border-light)",
-                            }}
-                        >
-                            <div className="grid grid-cols-2 gap-5">
-                                {[
-                                    { num: "97%", label: "Graft Survival Rate" },
-                                    { num: "4.7★", label: "Google Rating" },
-                                    { num: "5K+", label: "Happy Patients" },
-                                    { num: "0%", label: "EMI Available" },
-                                ].map((s) => (
-                                    <div key={s.label}>
-                                        <p
-                                            className="text-2xl font-bold"
-                                            style={{ color: "var(--text-primary)" }}
-                                        >
-                                            {s.num}
-                                        </p>
-                                        <p
-                                            className="text-[11px] font-medium mt-0.5"
-                                            style={{ color: "var(--text-muted)" }}
-                                        >
-                                            {s.label}
-                                        </p>
-                                    </div>
-                                ))}
-                            </div>
-                        </div>
+                        {/* Highlights */}
+                        <ClinicHighlightsCard variant="light" className="mb-6" />
 
                         {/* CTA */}
                         <a

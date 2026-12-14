@@ -18,15 +18,15 @@ const WARN_ICON = (
 
 const DEFAULT_RISKS = [
   { number: "01", title: "Confirm who operates", body: "Always verify that a qualified, registered plastic surgeon performs your surgery — not a technician. At Ryan Clinic, extraction, site creation, and implantation are done exclusively by a certified doctor.", type: "check", icon: CHECK_ICON },
-  { number: "02", title: "Verify single-use sterile instruments", body: "Confirm single-use, surgical-grade instruments and a properly maintained operating theatre. Ryan Clinic operates in a sterile, NABH-standard minor OT — always.", type: "check", icon: CHECK_ICON },
-  { number: "03", title: "Expect realistic survival figures", body: "Be wary of any clinic claiming '100% guaranteed' graft survival. Ryan Clinic achieves 97% graft survival with careful handling, but we never mislead you with impossible claims.", type: "warn", icon: WARN_ICON },
+  { number: "02", title: "Verify single-use sterile instruments", body: "Confirm single-use, surgical-grade instruments and a properly maintained operating theatre. Ryan Clinic follows structured sterile minor-OT protocols.", type: "check", icon: CHECK_ICON },
+  { number: "03", title: "Expect realistic survival figures", body: "Be wary of any clinic claiming '100% guaranteed' graft survival. Careful graft handling supports follicle viability, though individual outcomes vary by donor quality and healing.", type: "warn", icon: WARN_ICON },
   { number: "04", title: "Inspect genuine before/after cases", body: "Ask for real, consented patient cases — not stock photos. Documented procedures and patient reviews are available for you to inspect before booking.", type: "check", icon: CHECK_ICON },
 ];
 
 const DEFAULT_COMPARISON = [
-  { aspect: "Who performs extraction & implantation?", doctorLed: "A named, registered plastic surgeon (ask for registration number)", techLed: "100% Doctor-Led by Certified Surgeon" },
-  { aspect: "Can I inspect the operating theatre?", doctorLed: "Yes, on request prior to surgery date", techLed: "NABH-Standard Sterile Minor OT" },
-  { aspect: "Are surgical instruments single-use?", doctorLed: "Yes, CE-marked single-use packages opened in front of you", techLed: "100% Single-Use Disposable Kits" },
+  { aspect: "Who performs extraction & implantation?", doctorLed: "A named, registered plastic surgeon (ask for registration number)", techLed: "Doctor-Led Clinical Team" },
+  { aspect: "Can I inspect the operating theatre?", doctorLed: "Yes, on request prior to surgery date", techLed: "Sterile Minor OT Protocols" },
+  { aspect: "Are surgical instruments single-use?", doctorLed: "Yes, CE-marked single-use packages opened in front of you", techLed: "Single-Use Sterile Kits" },
   { aspect: "Is the quoted price all-inclusive?", doctorLed: "A written, all-inclusive figure after scalp analysis", techLed: "Written Price Transparency — Zero Hidden Fees" },
   { aspect: "What aftercare support is included?", doctorLed: "Written aftercare kit, saline spray, and 12-month follow-up visits", techLed: "Full 12-Month Growth Cycle Monitoring" },
 ];

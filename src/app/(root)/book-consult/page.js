@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import ClinicHighlightsCard from "@/components/common/ClinicHighlightsCard";
 import {
   Mail,
   Phone,
@@ -151,14 +152,14 @@ export default function BookConsult() {
               style={{ background: "rgba(255,255,255,0.14)", backdropFilter: "blur(6px)" }}
             >
               <Star className="w-2.5 h-2.5 fill-[#FFD700] text-[#FFD700]" />
-              2,000+ Happy
+              Sapphire FUE
             </span>
             <span
               className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-semibold text-white/95"
               style={{ background: "rgba(255,255,255,0.14)", backdropFilter: "blur(6px)" }}
             >
               <CheckCircle2 className="w-2.5 h-2.5 text-[#FFD700]" />
-              100% Free
+              Scalp Assessment
             </span>
             <span
               className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-semibold text-white/95"
@@ -262,17 +263,10 @@ export default function BookConsult() {
             ))}
           </div>
 
-          {/* Stats row */}
+          {/* Shared highlights row */}
           <div className="relative z-10">
             <div className="h-px bg-white/20 mb-5" />
-            <div className="grid grid-cols-3 gap-3 text-center">
-              {[["2,000+", "Happy Patients"], ["97%", "Graft Survival"], ["10+", "Years of Trust"]].map(([num, lbl]) => (
-                <div key={lbl}>
-                  <p className="text-xl xl:text-2xl font-extrabold font-outfit" style={{ color: "#FFD700" }}>{num}</p>
-                  <p className="text-[10px] text-white/70 mt-0.5 leading-tight">{lbl}</p>
-                </div>
-              ))}
-            </div>
+            <ClinicHighlightsCard variant="dark" />
           </div>
         </div>
 

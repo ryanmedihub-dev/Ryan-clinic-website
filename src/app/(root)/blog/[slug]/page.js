@@ -17,7 +17,7 @@ export async function generateMetadata({ params }) {
 
   return {
     title: blog.metaTitle || blog.pageTitle || blog.blogTitle || "Hair Transplant Guide | Ryan Clinic",
-    description: blog.metaDiscription || blog.pageDiscription || "Expert hair transplant insights from Ryan Clinic — India's only Turkey Sapphire FUE specialists.",
+    description: blog.metaDiscription || blog.pageDiscription || "Hair restoration articles and clinical guidance from Ryan Clinic.",
     robots: {
       index: true,
       follow: true,

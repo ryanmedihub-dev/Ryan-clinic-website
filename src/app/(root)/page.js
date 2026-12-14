@@ -45,7 +45,7 @@ import {
   OurResults,
   Testimonials,
   OurBranches,
-  WhyChooseRyanClinic,
+  WhyChooseRyanClinic, // removed duplicate from homepage below
   FaqSection,
   DelhiCostSection,
   ProcedureAndOverview,
@@ -119,7 +119,7 @@ export default function Home() {
       <HairTransplantPage />
       <FeaturesOverview />
       <OurResults />
-      <WhyChooseRyanClinic />
+      {/* Removed duplicate WhyChooseRyanClinic section; covered by HairTransplantPage & FeaturesOverview */}
       <TurkeySpecialists />
       <ProcedureAndOverview />
       <SplitCTA />

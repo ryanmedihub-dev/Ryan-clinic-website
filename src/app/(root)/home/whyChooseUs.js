@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import useTrackCTA from "@/lib/useTrackCTA";
+import ClinicHighlightsCard from "@/components/common/ClinicHighlightsCard";
 
 /* ══════════════════════════════════════════════════════
    WHY CHOOSE US
@@ -10,40 +11,28 @@ import useTrackCTA from "@/lib/useTrackCTA";
 function getWhyItems(city) {
   return [
     {
-      title: "100% Doctor-Led Surgery — Never Technicians",
-      body: `This is the most important thing to verify at any ${city} clinic. At Ryan Clinic, every surgical step — extraction, channel creation, and implantation — is performed by a certified hair transplant doctor in ${city}. We never hand any part of your surgery to a technician. Technician-led surgery is a leading cause of poor survival and unnatural hairlines across India — and it's exactly what we refuse to do.`,
+      title: "Doctor-Led Clinical Planning & Surgery",
+      body: `At Ryan Clinic in ${city}, your scalp evaluation, hairline design, and key surgical steps are overseen and performed by our medical team rather than handed off without doctor supervision.`,
     },
     {
-      title: "97% Graft Survival Rate",
-      body: "Using the original Choi Pen and a careful graft-preservation protocol, our grafts spend minimal time outside the body. The result is a graft survival rate of 97% — well above the Indian industry average of roughly 60–70%. Higher graft survival means denser, fuller, and more natural-looking hair.",
+      title: "Careful Graft Preservation Protocol",
+      body: "Using fine micro-instruments and controlled graft storage, we focus on minimizing time outside the body to support follicle viability. Actual growth and density depend on donor quality and individual healing.",
     },
     {
-      title: "Sterile, Surgical-Grade Operating Theatre",
-      body: "Every procedure is performed in a sterile operating theatre with single-use, surgical-grade instruments while following recognised safety standards. Patient safety, hygiene, and precision remain at the heart of every procedure we perform.",
+      title: "Sterile Operating Theatre Protocols",
+      body: "Procedures are performed in a sterile clinical environment using single-use, surgical-grade instruments and structured infection-control practices.",
     },
     {
-      title: "Transparent Pricing & Payment Options",
-      body: "Your complete cost — based on your exact graft count after a free scalp analysis — is confirmed before you commit. No hidden charges. Hair transplant procedures start from ₹40,000. Contact our team to discuss available payment options.",
+      title: "Transparent Consultation & Quotes",
+      body: "Your treatment plan and estimated graft count are discussed after an in-person scalp evaluation so you understand the full cost before committing. Contact our team to ask about available payment options.",
     },
     {
-      title: "18-Month Follow-Up Support",
-      body: "Ryan Clinic provides free follow-up consultations for 18 months after your procedure. Our WhatsApp support team is available 7 days a week to answer your questions, monitor progress, and help ensure the best possible outcome from your hair transplant.",
+      title: "Structured Recovery & Healing Guidance",
+      body: "Sapphire FUE uses fine recipient channels to limit surrounding tissue trauma. Most patients resume light desk work within about a week, with gradual hair growth maturing over 12–18 months.",
     },
     {
-      title: "Fastest Recovery — Back to Work in 5–7 Days",
-      body: "Ryan Clinic's Sapphire FUE technique creates smaller, more precise recipient channels than traditional steel-blade FUE. This means significantly less tissue trauma, less swelling, and faster scalp healing. Most patients return to desk work within 5–7 days. Strenuous activity resumes at 3 weeks. Full, permanent results are visible at 12–18 months post-procedure.",
-    },
-    {
-      title: "Lifetime Follow-Up Support",
-      body: `Our relationship with you does not end at discharge. Ryan Clinic provides free follow-up consultations for 18 months post-procedure across all our branches. Our dedicated WhatsApp support team is available 7 days a week to answer every recovery question, track your growth progress, and ensure your results are everything you expected.`,
-    },
-    {
-      title: "Trusted by Celebrities, Influencers & NRI Patients",
-      body: `Ryan Clinic has been trusted by Bollywood actors, Instagram influencers, and public figures for their personal hair restoration journeys. Patients from the UK, Dubai, USA, Canada, and Australia choose Ryan Clinic because Turkey-quality Sapphire FUE results at Indian prices is an opportunity available nowhere else. Over 10,000 successful procedures across India speak for themselves.`,
-    },
-    {
-      title: "Sterile OT Standards & NABH-Compliant Facility",
-      body: "Every hair transplant at Ryan Clinic is performed in a fully sterile, NABH-compliant operation theatre. All instruments are single-use and surgical-grade. Our clinical protocols meet international OT hygiene standards — the same standards applied in Turkey's leading hair transplant centres. Your safety is not a checkbox at Ryan Clinic. It is the foundation everything else is built on.",
+      title: "Post-Procedure Follow-Up Care",
+      body: `Our care continues after your procedure day. Ryan Clinic provides scheduled post-procedure follow-up consultations and recovery guidance across our branches.`,
     },
   ];
 }
@@ -96,32 +85,11 @@ export default function WhyChooseUs({
 
             <p className="text-gray-500 text-sm md:text-[15px] leading-relaxed mb-8 max-w-lg">
               {description ||
-                `When comparing hair transplant clinics in ${city}, patients should consider the medical team, treatment planning, graft handling, hairline design, hygiene, pricing transparency and aftercare. Ryan Clinic focuses on doctor-led treatment planning, personalised graft assessment and structured follow-up support. Clinic-specific experience, patient numbers, ratings or outcome claims should be displayed only where they can be verified and kept consistent across the website.`}
+                `When comparing hair transplant clinics in ${city}, patients should consider the medical team, treatment planning, graft handling, hairline design, hygiene, pricing transparency, and aftercare. Ryan Clinic focuses on doctor-led planning, personalised graft assessment, and structured follow-up support.`}
             </p>
 
-            {/* Stats grid */}
-            {!hideStats && (
-              <div className="grid grid-cols-2 gap-3 mb-8">
-                {[
-                  { num: "5,000+", label: "Patients Treated" },
-                  { num: "97%", label: "Graft Survival Rate" },
-                  { num: "₹40,000", label: "Starting Price" },
-                  { num: "18 Months", label: "Follow-Up Support" },
-                ].map((s) => (
-                  <div
-                    key={s.label}
-                    className="bg-white border border-gray-100 rounded-xl p-4 flex flex-col gap-1"
-                  >
-                    <span className="text-2xl font-bold text-gray-900">
-                      {s.num}
-                    </span>
-                    <span className="text-[11px] text-gray-400 font-medium tracking-wide">
-                      {s.label}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            )}
+            {/* Shared highlights grid */}
+            {!hideStats && <ClinicHighlightsCard variant="light" className="mb-8" />}
 
             {/* Clinic image */}
             <div className="relative rounded-2xl overflow-hidden h-60 sm:h-72 shadow-sm border border-gray-100">
@@ -146,7 +114,7 @@ export default function WhyChooseUs({
               <div className="absolute bottom-0 inset-x-0 p-5">
                 <span className="block w-6 h-0.5 mb-2 rounded-full bg-yellow-400/80" />
                 <p className="text-sm font-bold text-white leading-snug">
-                  {imageTitle || "Trusted By 5,000+ Patients"}
+                  {imageTitle || "Personalised Hair Restoration Care"}
                 </p>
                 <p className="text-[11px] text-white/55 mt-0.5">
                   {imageCaption || `${city} Hair Transplant Specialists`}

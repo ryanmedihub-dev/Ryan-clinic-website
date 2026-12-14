@@ -5,6 +5,7 @@ import { useState } from "react";
 import ContactForm from "@/components/pages/contactForm";
 import FAQSection from "@/components/surgery/FAQSection";
 import PageBanner from "@/components/layouts/pageBanner";
+import ClinicHighlightsCard from "@/components/common/ClinicHighlightsCard";
 import useTrackCTA from "@/lib/useTrackCTA";
 import {
   AnimatedCard,
@@ -423,20 +424,7 @@ export default function SurgeryPageClient({ data }) {
                     ))}
                   </div>
                 ) : (
-                  <div className="grid grid-cols-3 gap-4 pt-4 pb-6 border-y border-gray-100">
-                    <div>
-                      <p className="text-lg md:text-xl font-black text-[#e30a17]">100%</p>
-                      <p className="text-gray-400 text-xs mt-0.5 font-medium">Doctor Led</p>
-                    </div>
-                    <div>
-                      <p className="text-lg md:text-xl font-black text-gray-900">97%</p>
-                      <p className="text-gray-400 text-xs mt-0.5 font-medium">Graft Survival</p>
-                    </div>
-                    <div>
-                      <p className="text-lg md:text-xl font-black text-gray-900">NABH</p>
-                      <p className="text-gray-400 text-xs mt-0.5 font-medium">Sterile OT</p>
-                    </div>
-                  </div>
+                  <ClinicHighlightsCard variant="light" className="my-4" />
                 )}
 
                 <div className="mt-8">
@@ -489,8 +477,8 @@ export default function SurgeryPageClient({ data }) {
                           <CheckCircle2 className="w-3.5 h-3.5" />
                         </span>
                         <div>
-                          <p className="text-xs font-bold text-[#302658] leading-tight">100% Doctor-Led</p>
-                          <p className="text-[10px] text-gray-500">Every incision &amp; graft</p>
+                          <p className="text-xs font-bold text-[#302658] leading-tight">Personalised Procedure</p>
+                          <p className="text-[10px] text-gray-500">Planned after scalp evaluation</p>
                         </div>
                       </div>
                     </div>
@@ -1336,7 +1324,7 @@ export default function SurgeryPageClient({ data }) {
                     </div>
                   ))
                 ) : (
-                  [["12+", "Years Care"], ["10K+", "Procedures"], ["97%", "Graft Rate"], ["4.7 ★", "Reviews"]].map(([n, l]) => (
+                  [["Doctor-Led", "Clinical Care"], ["Sapphire FUE", "Precision Technique"], ["Sterile OT", "Hygiene Standards"], ["18 Mo", "Follow-Up"]].map(([n, l]) => (
                     <div key={l} className="bg-white/5 border border-white/10 rounded-2xl p-3 text-center">
                       <p className="text-lg font-black text-[#e30a17]">{n}</p>
                       <p className="text-[9px] font-bold text-white/40 mt-0.5 uppercase tracking-wider">{l}</p>

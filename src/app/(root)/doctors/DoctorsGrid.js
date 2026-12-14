@@ -10,13 +10,6 @@ import { getValidImageSrc } from "@/lib/utils";
 import { useState, useEffect } from "react";
 import { doctors as staticDoctors } from "@/lib/doctorsData";
 
-const trustStats = [
-  { value: "10,000+", label: "Successful Procedures" },
-  { value: "97%", label: "Graft Survival Rate" },
-  { value: "4.7 ★", label: "Google Rating" },
-  { value: "12+", label: "Years of Excellence" },
-];
-
 /* ─────────────────────────────────────────
    SHARED MICRO-COMPONENTS
 ───────────────────────────────────────── */
@@ -452,41 +445,7 @@ export default function DoctorsGrid() {
           </div>
         </div>
 
-        {/* ── trust stats bar ── */}
-        {/* <div
-          className="grid grid-cols-2 md:grid-cols-4 rounded-2xl overflow-hidden mb-14"
-          style={{
-            border: "1px solid var(--border-light)",
-            background: "var(--bg-main)",
-            boxShadow: "0 2px 16px rgba(0,0,0,0.04)",
-          }}
-        >
-          {trustStats.map((s, i) => (
-            <div
-              key={s.label}
-              className="flex flex-col items-center justify-center py-7 px-4 text-center"
-              style={{
-                borderRight: i < trustStats.length - 1 ? "1px solid var(--border-light)" : "none",
-              }}
-            >
-              <span
-                className="text-3xl md:text-4xl font-bold leading-none"
-                style={{
-                  color: "var(--primary-red)",
-                  fontFamily: "'Playfair Display', Georgia, serif",
-                }}
-              >
-                {s.value}
-              </span>
-              <span
-                className="text-[10px] font-bold uppercase tracking-[0.16em] mt-2"
-                style={{ color: "var(--text-muted)" }}
-              >
-                {s.label}
-              </span>
-            </div>
-          ))}
-        </div> */}
+        {/* Obsolete commented inline trustStats bar removed */}
 
         {/* ── cards stack ── */}
         <div className="flex flex-col gap-8">

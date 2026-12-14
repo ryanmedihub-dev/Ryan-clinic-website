@@ -7,6 +7,7 @@ import Image from "next/image";
 import "swiper/css";
 import "swiper/css/navigation";
 import useTrackCTA from "@/lib/useTrackCTA";
+import ClinicHighlightsCard from "@/components/common/ClinicHighlightsCard";
 
 import DelhiImg from "../../../../public/uploads/Delhi.webp";
 import MumbaiImg from "../../../../public/uploads/Mumbai.webp";
@@ -21,7 +22,7 @@ const locations = [
   { name: "Pune", image: MumbaiImg, link: "/hair-transplant-in-pune" },
   { name: "Patna", image: DelhiImg, link: "/hair-transplant-in-patna" },
   { name: "Ahmedabad", image: MumbaiImg, link: "/hair-transplant-in-ahmedabad" },
-  { name: "Bangalore", image: HyderabadImg, link: "/hair-transplant-in-banglore" },
+  { name: "Bangalore", image: HyderabadImg, link: "/hair-transplant-in-bangalore" },
   { name: "Jammu", image: DelhiImg, link: "/hair-transplant-in-jammu" },
   { name: "Lucknow", image: DelhiImg, link: "/hair-transplant-in-lucknow" },
   { name: "Kolkata", image: DelhiImg, link: "/hair-transplant-in-kolkata" },
@@ -85,7 +86,7 @@ export default function OurBranches() {
               className="leading-relaxed text-base md:text-lg mb-4"
               style={{ color: "rgba(255,255,255,0.75)" }}
             >
-              Ryan Clinic leads India&apos;s No.1 hair transplant space with branches equipped for advanced Turkey Sapphire FUE. Skilled doctors, modern OT infrastructure and per-graft transparent pricing — available across India.
+              Ryan Clinic offers Sapphire FUE hair restoration across India with trained doctors, sterile clinical infrastructure, and transparent per-graft treatment planning.
             </p>
 
             <p
@@ -95,29 +96,8 @@ export default function OurBranches() {
               The best hair restoration clinic is closer than you think.
             </p>
 
-            {/* Stats row */}
-            <div className="flex gap-8 mb-8">
-              {[
-                { num: "20", label: "Cities" },
-                { num: "5K+", label: "Patients" },
-                { num: "97%", label: "Graft Survival" },
-              ].map((s) => (
-                <div key={s.label}>
-                  <p
-                    className="text-2xl font-bold"
-                    style={{ color: "var(--accent-gold)" }}
-                  >
-                    {s.num}
-                  </p>
-                  <p
-                    className="text-[11px] font-medium tracking-wide mt-0.5"
-                    style={{ color: "rgba(255,255,255,0.5)" }}
-                  >
-                    {s.label}
-                  </p>
-                </div>
-              ))}
-            </div>
+            {/* Highlights row */}
+            <ClinicHighlightsCard variant="dark" className="mb-8" />
 
             <div className="flex flex-col sm:flex-row gap-3">
               <a

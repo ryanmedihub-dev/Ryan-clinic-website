@@ -6,8 +6,8 @@ const features = [
       </svg>
     ),
     number: "01",
-    title: "India's Only Turkey Sapphire FUE Clinic",
-    text: "The only clinic in India using Turkey's authentic Sapphire FUE with the original Choi Pen. Sharper sapphire blades, less scalp trauma, 97% graft survival — results no other Indian clinic can match.",
+    title: "Sapphire FUE & Choi Implanter Technique",
+    text: "Our clinics use fine sapphire blades and Choi implanter pens designed for precise recipient-channel creation and controlled graft placement.",
   },
   {
     icon: (
@@ -16,8 +16,8 @@ const features = [
       </svg>
     ),
     number: "02",
-    title: "100% Doctor-Led Surgery — No Technicians",
-    text: "Every extraction, channel creation, and implantation is performed exclusively by certified doctors — never technicians. This single commitment separates Ryan Clinic from 95% of hair transplant clinics across Delhi, Mumbai, and Hyderabad.",
+    title: "Doctor-Led Surgical Planning & Care",
+    text: "Key surgical steps are overseen and performed by qualified clinicians with individualised scalp assessment and sterile clinical protocols across our branches.",
   },
   {
     icon: (
@@ -36,8 +36,8 @@ const features = [
       </svg>
     ),
     number: "04",
-    title: "97% Graft Survival Rate",
-    text: "The original Choi Pen minimizes the time grafts spend outside the body during implantation. Combined with our proprietary graft preservation protocol, Ryan Clinic consistently achieves 97% graft survival — far above the Indian industry average of 60–70%.",
+    title: "Careful Graft Handling & Preservation",
+    text: "Using Choi implanter pens and structured graft-holding protocols helps minimise out-of-body time during implantation to support healthy follicle viability. Individual outcomes vary.",
   },
   {
     icon: (
@@ -46,8 +46,8 @@ const features = [
       </svg>
     ),
     number: "05",
-    title: "Completely Pain-Free Procedure",
-    text: "Ryan Clinic's Sapphire FUE uses micro-instruments of just 0.7–0.9mm under premium local anaesthesia. The procedure is virtually pain-free throughout. Most patients watch movies or nap comfortably during the 6–8 hour surgery. No general anaesthesia. No hospital admission.",
+    title: "Local Anaesthesia for Patient Comfort",
+    text: "Sapphire FUE uses fine micro-instruments under local anaesthesia as a day procedure, helping keep discomfort minimal without general anaesthesia or hospital admission.",
   },
   {
     icon: (
@@ -56,8 +56,8 @@ const features = [
       </svg>
     ),
     number: "06",
-    title: "Fastest Recovery — Back to Work in 5–7 Days",
-    text: "Sapphire blades create smaller, more precise recipient channels than traditional steel-blade FUE — resulting in less tissue trauma, less swelling, and significantly faster healing. Most Ryan Clinic patients return to desk work within 5–7 days and see full permanent results at 12–18 months.",
+    title: "Structured Recovery — Desk Work in 5–7 Days",
+    text: "Fine sapphire micro-channels support clean healing with minimal downtime. Most patients resume routine desk work within 5–7 days, with gradual hair regrowth developing over 12–18 months.",
   },
   {
     icon: (
@@ -86,8 +86,8 @@ const features = [
       </svg>
     ),
     number: "09",
-    title: "Trusted by 5,000+ Patients Across India & Abroad",
-    text: "Ryan Clinic has performed over 10,000 successful hair transplant procedures across Delhi, Mumbai, and Hyderabad. Trusted by Bollywood actors, Instagram influencers, and NRI patients from the UK, Dubai, USA, and Canada — because Turkey-quality results at Indian prices exist only here.",
+    title: "Multi-City Clinical Presence Across India",
+    text: "Patients from Delhi NCR, Mumbai, Hyderabad, Bangalore, Gurgaon, Noida, and abroad consult Ryan Clinic for doctor-led hair restoration and structured post-procedure follow-up.",
   },
 ];
 
@@ -99,7 +99,7 @@ export default function FeaturesOverview() {
         <div className="flex items-center gap-3 mb-4 md:mb-8">
           <span className="block w-8 h-px bg-[#D32F2F]" />
           <span className="text-[#D32F2F] text-[11px] font-semibold tracking-[0.22em] uppercase">
-            Trusted by 5,000+ Patients
+            Doctor-Led Hair Restoration
           </span>
         </div>
 
