@@ -10,6 +10,8 @@ import {
   UserCheck,
 } from "lucide-react";
 
+export const dynamic = "force-dynamic";
+
 /* ─── Metadata ───────────────────────────────────────────────────────────── */
 
 export const metadata = {

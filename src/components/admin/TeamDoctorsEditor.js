@@ -109,7 +109,7 @@ export default function TeamDoctorsEditor({
                     value={td.doctorName || ""}
                     onChange={(e) => handleFieldChange(idx, "doctorName", e.target.value)}
                     className="w-full mt-1 p-2 border rounded-md text-sm"
-                    placeholder="e.g. Sayali Sanjay Kote"
+                    placeholder="e.g. Dr. DR TIWARI"
                   />
                 </div>
                 <div>
