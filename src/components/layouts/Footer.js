@@ -70,7 +70,7 @@ const branches = [
   },
   {
     city: "Noida",
-    address: "Sector 18, Noida, Uttar Pradesh – 201301",
+    address: "Hazipur, Sector 104, Noida, Uttar Pradesh 201304",
     phone: "+91-9911111247",
   },
 ];
